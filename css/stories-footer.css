@@ -1,0 +1,117 @@
+/* Fixed bottom navigation for story categories and levels. */
+body {
+  padding-bottom: calc(88px + env(safe-area-inset-bottom, 0px));
+}
+
+#storiesBar.stories-bar {
+  position: fixed;
+  z-index: 150;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  max-width: none;
+  min-height: 72px;
+  margin: 0;
+  padding: 8px 14px calc(8px + env(safe-area-inset-bottom, 0px));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-wrap: nowrap;
+  gap: 8px;
+  overflow-x: auto;
+  overflow-y: visible;
+  background: color-mix(in srgb, var(--card) 94%, transparent);
+  border-top: 1px solid var(--line);
+  box-shadow: 0 -8px 24px rgba(15, 23, 42, 0.12);
+  backdrop-filter: blur(14px);
+  -webkit-backdrop-filter: blur(14px);
+  scrollbar-width: none;
+}
+
+#storiesBar.stories-bar::-webkit-scrollbar {
+  display: none;
+}
+
+/* The three category selectors are compact, tap-friendly bubble buttons. */
+#storiesBar .story-item:nth-of-type(-n + 3) {
+  min-width: 0;
+  flex-direction: row;
+  gap: 6px;
+  padding: 5px 10px 5px 5px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: var(--card);
+  box-shadow: 0 2px 8px rgba(15, 23, 42, 0.08);
+  transition: transform 0.16s ease, box-shadow 0.16s ease, border-color 0.16s ease;
+}
+
+#storiesBar .story-item:nth-of-type(-n + 3):hover {
+  transform: translateY(-2px);
+  border-color: var(--gold);
+  box-shadow: 0 5px 14px rgba(154, 59, 10, 0.16);
+}
+
+#storiesBar .story-item:nth-of-type(-n + 3).active {
+  border-color: var(--brand);
+  background: var(--brand-soft);
+}
+
+#storiesBar .story-item:nth-of-type(-n + 3) .story-ring {
+  width: 30px;
+  height: 30px;
+  padding: 2px;
+}
+
+#storiesBar .story-item:nth-of-type(-n + 3) .story-core {
+  font-size: 13px;
+}
+
+#storiesBar .story-item:nth-of-type(-n + 3) .story-label {
+  font-size: 11px;
+}
+
+#storiesBar .story-sep {
+  min-height: 34px;
+  margin: 0 3px;
+}
+
+#storiesBar .story-item:focus-visible {
+  outline: 3px solid var(--gold);
+  outline-offset: 3px;
+}
+
+body.dark #storiesBar.stories-bar {
+  background: rgba(22, 29, 43, 0.94);
+}
+
+body.dark #storiesBar .story-item:nth-of-type(-n + 3) {
+  background: #1e2738;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding-bottom: calc(82px + env(safe-area-inset-bottom, 0px));
+  }
+
+  #storiesBar.stories-bar {
+    min-height: 68px;
+    justify-content: flex-start;
+    gap: 6px;
+    padding-right: 10px;
+    padding-left: 10px;
+  }
+
+  #storiesBar .story-item:nth-of-type(-n + 3) {
+    gap: 5px;
+    padding-right: 8px;
+  }
+
+  #storiesBar .story-item:nth-of-type(-n + 3) .story-label {
+    font-size: 10px;
+  }
+
+  #storiesBar .story-item:not(:nth-of-type(-n + 3)) {
+    min-width: 38px;
+  }
+}
