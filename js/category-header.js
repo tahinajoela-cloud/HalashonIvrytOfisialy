@@ -50,12 +50,13 @@
     return slides;
   };
 
-  var mobilePhraseOrder = document.createElement('style');
-  mobilePhraseOrder.textContent = [
+  var lessonStyles = document.createElement('style');
+  lessonStyles.textContent = [
     'body.mode-mobile .conversation-phrases tbody tr { display:flex !important; flex-direction:column; }',
     'body.mode-mobile .conversation-phrases tbody tr > td.he-cell { order:1; }',
     'body.mode-mobile .conversation-phrases tbody tr > td.pron-col { order:2; }',
-    'body.mode-mobile .conversation-phrases tbody tr > td.col-mg { order:3; }'
+    'body.mode-mobile .conversation-phrases tbody tr > td.col-mg { order:3; }',
+    '#lessonView { -webkit-user-select:none; user-select:none; -webkit-touch-callout:none; }'
   ].join('\n');
-  document.head.appendChild(mobilePhraseOrder);
+  document.head.appendChild(lessonStyles);
 })();
