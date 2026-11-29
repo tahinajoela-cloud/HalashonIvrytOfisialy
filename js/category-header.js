@@ -1,9 +1,9 @@
-/* Put the three category story buttons in the header and leave levels in the footer. */
+/* Split category story buttons into the header; keep level stories in the footer. */
 (function () {
-  var renderStories = App.renderStories;
+  var originalRenderStories = App.renderStories;
 
   App.renderStories = function () {
-    renderStories.call(this);
+    originalRenderStories.call(this);
 
     var categoryBar = document.getElementById('categoryBar');
     var levelsBar = document.getElementById('storiesBar');
@@ -17,5 +17,8 @@
     categoryButtons.forEach(function (button) {
       categoryBar.appendChild(button);
     });
+
+    var separator = levelsBar.querySelector('.story-sep');
+    if (separator) separator.remove();
   };
 })();

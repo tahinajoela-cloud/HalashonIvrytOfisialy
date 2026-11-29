@@ -1,4 +1,4 @@
-/* Fixed page footer containing the level picker. */
+/* Footer contains only level stories; category stories sit in the header controls. */
 body {
   padding-bottom: calc(78px + env(safe-area-inset-bottom, 0px));
 }
@@ -30,18 +30,26 @@ body {
   overflow: visible;
 }
 
-.category-bar {
-  width: 100%;
-  padding: 4px 12px;
-  gap: 14px;
+.controls .category-bar {
+  max-width: none;
+  margin: 0;
+  padding: 0;
+  gap: 8px;
+  overflow: visible;
 }
 
 .category-bar .story-item {
-  min-width: 82px;
+  min-width: 76px;
+}
+
+.category-bar .story-ring {
+  width: 34px;
+  height: 34px;
+  padding: 2px;
 }
 
 .category-bar .story-label {
-  font-size: 11px;
+  font-size: 10px;
 }
 
 body.dark .stories-footer {
@@ -57,11 +65,15 @@ body.dark .stories-footer {
     min-height: 64px;
   }
 
-  .category-bar {
-    gap: 8px;
+  .controls .category-bar {
+    gap: 3px;
   }
 
   .category-bar .story-item {
-    min-width: 72px;
+    min-width: 64px;
+  }
+
+  .category-bar .story-label {
+    font-size: 9px;
   }
 }
