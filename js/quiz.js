@@ -1,0 +1,2 @@
+// quiz.js - Enigmes = TANTARA FOHY (Qriyah), TSY quiz
+var Quiz={toggleMg:function(id){var el=document.getElementById(id);if(!el)return;el.style.display=(el.style.display==='none')?'':'none';},askReading:function(q){if(!q)return;var ap=String.fromCharCode(39);var a=prompt('Taorian'+ap+'ny famakiana ny sombin-tantara :\n\n'+q.mg_title+'\n\nInona no nitranga voalohany?');if(a===null)return;alert('Voaray. Avereno vakiana ny sombin-tantara hebreo.');}};

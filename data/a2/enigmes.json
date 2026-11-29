@@ -1,0 +1,561 @@
+{
+ "niveau": "A2",
+ "type": "enigmes",
+ "qriyah": [
+  {
+   "n": 1,
+   "he_title": "עוֹרְכִים אֶת הַשֻּׁלְחָן",
+   "mg_title": "Velarina ny latabatra",
+   "he_text": "הִגִּיעַ זְמַן אֲרוּחַת הָעֶרֶב. הַיְּלָדִים עוֹזְרִים לַעֲרֹךְ אֶת הַשֻּׁלְחָן. יָרֶד מֵשִׂים מַפָּה לְבָנָה. יָפָה מְבִיאָה אֶת הַצַּלָּחוֹת. הַצַּלָּחוֹת עֲשׂוּיוֹת מֵחַרְסִינָה. צָרִיךְ לָשִׂים מַזְלֵג מִשְּׂמֹאל. הַסַּכִּין נִמְצָא מִיָּמִין. הַכַּף מֻנַחַת לְיַד הַסַּכִּין. אֲנַחְנוּ צְרִיכִים גַּם כַּפִּיּוֹת לַקִּנּוּחַ. יָרֶד מְחַלֵּק מַפִּיּוֹת נְיָר. יָפָה שָׂמָה כּוֹסוֹת לְכֻלָּם. הַשֻּׁלְחָן נִרְאֵה יָפֶה מְאֹד. אִמָּא מְבִיאָה אֶת הַקַּנְקַן. יֵשׁ מַיִם קָרִים עִם לִימוֹן. אַבָּא מַנִּיחַ אֶת הַלֶּחֶם בַּמֶּרְכָּז. הַכִּסְּאוֹת מְסֻדָּרִים סָבִיב. יָרֶד מוֹסִיף מְלַחִיָּה. אַל תִּשְׁכְּחוּ אֶת הַפִּלְפֵּל. הָאֹכֶל כִּמְעַט מוּכָן. בְּתֵאָבוֹן לְכֻלָּם!",
+   "mg_text": "Migadona ny fotoanan’ny sakafo hariva. Ny ankizy dia manampy mamelatra ny latabatra. Mametraka lamba latabatra fotsy i Yared. Mitondra an’ireo lovia i Yafah. Vita tamin’ny bakoly tanimanga ireo lovia. Mila apetraka eo ankavia ny sotrorovitra. Eo ankavanana no ahitana ny antsy. Avela ho eo akaikin’ny antsy ny sotro. Mila sotrokely ihany koa isika amin’ny tsindri-tsakafo. Mizara mosara taratasy an-databatra i Yared. Mametraka vera ho an’ny rehetra i Yafah. Hita ho tena tsara tarehy ilay latabatra. Mitondra karafy i Neny. Izany misy rano mangatsiaka misy voasary makirana. Mamela ny mofo ho eo afovoany i Dada. Alamina ho manodidina ireo seza. Manampy fitoeran-tsira i Yared. Aza adinoinareo ny dipoavatra. Kely sisa dia voaomana ny sakafo. Mazotoa homana daholo ny rehetra !",
+   "phon_title": "orkhim et hashulchan",
+   "phon_text": "higia zma aruchat haerev. hayeladim ozrim laarokh et hashulchan. yared mesim mapah levanah. yafah meviah et hatsalachot. hatsalachot asuyot mecharsinah. tsarikh lasim mazleg mismol. hasakin nimtsa miyamin. hakaf munachat leyad hasakin. anachnu tsrikhim gam kampiyot laqinuach. yared mechaleq mapiyot neyar. yafah samah kosot lekhulam. hashulchan nireh yafeh meod. ima meviah et haqanqan. yesh mayim qarim im limon. aba maniach et halechem bamerkaz. hakisot mesudarim saviv. yared mosif melachiyah. al tishkechu et hapilpel. haokhel kimeat mukhan. beteavon lekhulam !",
+   "vocabulaire": [
+    {
+     "he": "קַנְקַן",
+     "mg": "Karafy",
+     "phon": "qanqan"
+    },
+    {
+     "he": "אֲרוּחַת עֶרֶב",
+     "mg": "Sakafo hariva",
+     "phon": "aruchat erev"
+    },
+    {
+     "he": "לִימוֹן",
+     "mg": "Voasary makirana",
+     "phon": "limon"
+    },
+    {
+     "he": "לַעֲרֹךְ",
+     "mg": "Mamelatra / Mandamina",
+     "phon": "laarokh"
+    },
+    {
+     "he": "מֶרְכָּז",
+     "mg": "Afovoany / Ivo",
+     "phon": "merkaz"
+    },
+    {
+     "he": "מַפָּה",
+     "mg": "Lamba latabatra",
+     "phon": "mapah"
+    },
+    {
+     "he": "כִּסֵּא",
+     "mg": "Seza",
+     "phon": "kise"
+    },
+    {
+     "he": "צַלַּחַת",
+     "mg": "Lovia",
+     "phon": "tsalachat"
+    },
+    {
+     "he": "מְלַחִיָּה",
+     "mg": "Fitoeran-tsira / Boatin-tsira",
+     "phon": "melachiyah"
+    },
+    {
+     "he": "מַזְלֵג",
+     "mg": "Sotrorovitra",
+     "phon": "mazleg"
+    },
+    {
+     "he": "פִּלְפֵּל",
+     "mg": "Dipoavatra",
+     "phon": "pilpel"
+    },
+    {
+     "he": "סַכִּין",
+     "mg": "Antsy",
+     "phon": "sakin"
+    },
+    {
+     "he": "מְסֻדָּר",
+     "mg": "Alamina / Voalamina",
+     "phon": "mesudar"
+    },
+    {
+     "he": "כַּף",
+     "mg": "Sotro",
+     "phon": "kaf"
+    },
+    {
+     "he": "קִנּוּחַ",
+     "mg": "Tsindrin-tsakafo",
+     "phon": "qinuach"
+    },
+    {
+     "he": "כַּפִּית",
+     "mg": "Sotrokely",
+     "phon": "kapit"
+    },
+    {
+     "he": "בְּתֵאָבוֹן",
+     "mg": "Mazotoa homana",
+     "phon": "beteavon"
+    },
+    {
+     "he": "מַפִּית",
+     "mg": "Mosara an-databatra",
+     "phon": "mapit"
+    },
+    {
+     "he": "שְׂמֹאל / יָמִין",
+     "mg": "Ankavia / Ankavanana",
+     "phon": "smol / yamin"
+    },
+    {
+     "he": "כּוֹס",
+     "mg": "Vera / Kaopy",
+     "phon": "kos"
+    }
+   ]
+  },
+  {
+   "n": 2,
+   "he_title": "יָרֶד לֹא אוֹהֵב בְּרוֹקוֹלִי",
+   "mg_title": "Tsy tia brokoly i Yared",
+   "he_text": "הַיּוֹם אוֹכְלִים דָּג וִירָקוֹת. יָרֶד מִסְתַּכֵּל עַל הַצַּלַּחַת שֶׁלּוֹ. יֵשׁ עָלֶיהָ בְּרוֹקוֹלִי יָרֹק. \"אֲנִי לֹא אוֹהֵב בְּרוֹקוֹלִי\", הוּא אוֹמֵר. אִמָּא אוֹמֶרֶת: \"זֶה בָּרִיא מְאֹד\". יָרֶד עוֹשֶׂה פַּרְצוּף חָמוּץ. הוּא מְזִיז אֶת הַבְּרוֹקוֹלִי הַצִּדָּה. יָפָה אוֹכֶלֶת אֶת שֶׁלָּהּ בְּשִׂמְחָה. הִיא אוֹמֶרֶת שֶׁזֶּה כְּמוֹ עֵץ קָטָן. אַבָּא מַבְטִיחַ קִנּוּחַ לְמִי שֶׁיֹּאכַל. יָרֶד מְנַסֶּה בִּיס קָטָן. הוּא לוֹעֵס לְאַט לְאַט. זֶה לֹא כָּל כָּךְ גָּרוּעַ. הַטַּעַם דַּוְקָא נֶחְמָד. יָרֶד מוֹסִיף קְצָת מֶלַח. \"כָּל הַכָּבוֹד, יָרֶד!\" אוֹמֵר אַבָּא. הַצַּלַּחַת עַכְשָׁו רֵיקָה. הַבְּרוֹקוֹלִי נֶעְלַם בַּבֶּטֶן. יָרֶד מַרְגִּישׁ חָזָק כְּמוֹ גִּבּוֹר. עַכְשָׁו מַגִּיעַ לוֹ גְּלִידָה.",
+   "mg_text": "Mihinana hazandrano sy legioma, ny anio. Mijerijery ny eo an-doviany i Yared. Misy brokoly maitso izato eo amboniny. \"Tsy tia brokoly aho\", hoy izy. Hoy i Neny hoe : \"Tena mahasalama io\". Manao tarehy marikivy i Yared. Atosiny ho amin’ny sisiny ny brokoly. Yafah kosa mihinana ny azy amin-kafaliana. Milaza izy fa ohatran’ny hazo kely ilay izy. Mampanantena tsindrin-tsakafo ho an’izay mihinana i Dada. Miezaka manandrana indraim-bava kely i Yared. Mitsako miadana dia miadana izy. Tsy dia ho mahatsiravina loatra ilay izy. Ilay tsirony aza tena mampilendalenda. Manampy sira kely i Yared. \"Pao-tsatroka Yared an !\" hoy i Dada. Foana izao ny lovia. Nanjavona any an-kibo ny brokoly. Mahatsapa ho manan-kery toy ny lehilahy mahery i Yared. Ankehitriny, mendrika ny hahazo fanalamamy izy.",
+   "phon_title": "yared lo ohev brokoli",
+   "phon_text": "hayom okhlim dag viraqot. yared mistakel al hatsalachat shelo. yesh aleyha broqoli yaroq. ‘’ani lo ohev broqoli’’, hu omer. ima omeret :’’zeh bari meod’’. yared oseh partsuf chamuts. hu meziz et habroqoli hatsidah. yafah okhelet et shelah besimchah. hi omeret shezeh kmo ets qatan. aba mavtiach qinuach lemi sheyokhal. yared menaseh bis qatan. hu loes leat leat. zeh lo kol kakh garua. hataam davqah nechmad. yared mosif qtsat melach. ‘’kol hakavod, yared !’’ omer aba. hatsalachat akhshav reyqah. habroqoli neelam babeten. yared margish chazaq kmo gibor. akhshav magia lo glidah.",
+   "vocabulaire": [
+    {
+     "he": "לְנַסּוֹת",
+     "mg": "Miezaka manandrana",
+     "phon": "lenasot"
+    },
+    {
+     "he": "לֶאֱהֹב",
+     "mg": "Tia",
+     "phon": "leehov"
+    },
+    {
+     "he": "בִּיס",
+     "mg": "Indraim-bava",
+     "phon": "bis"
+    },
+    {
+     "he": "בְּרוֹקוֹלִי",
+     "mg": "Brokoly",
+     "phon": "broqoli"
+    },
+    {
+     "he": "לִלְעֹס",
+     "mg": "Mitsako",
+     "phon": "lilos"
+    },
+    {
+     "he": "דָּג",
+     "mg": "Hazandrano, trondro",
+     "phon": "dag"
+    },
+    {
+     "he": "גָּרוּעַ",
+     "mg": "Ratsy / Mahatsiravina",
+     "phon": "garua"
+    },
+    {
+     "he": "יָרֹק",
+     "mg": "Maitso",
+     "phon": "yaroq"
+    },
+    {
+     "he": "טַעַם",
+     "mg": "Tsiro",
+     "phon": "taam"
+    },
+    {
+     "he": "בָּרִיא",
+     "mg": "Mahasalama / Tomady",
+     "phon": "bari"
+    },
+    {
+     "he": "כָּל הַכָּבוֹד",
+     "mg": "Pao-tsatroka",
+     "phon": "kol hakavod"
+    },
+    {
+     "he": "פַּרְצוּף",
+     "mg": "Tarehy",
+     "phon": "partsuf"
+    },
+    {
+     "he": "רֵיק",
+     "mg": "Foana, tsy misy na inona",
+     "phon": "reyq"
+    },
+    {
+     "he": "חָמוּץ",
+     "mg": "Marikivy",
+     "phon": "chamuts"
+    },
+    {
+     "he": "בֶּטֶן",
+     "mg": "Kibo",
+     "phon": "beten"
+    },
+    {
+     "he": "לְהָזִיז",
+     "mg": "Manakisaka / Manosika",
+     "phon": "lehaziz"
+    },
+    {
+     "he": "גִּבּוֹר",
+     "mg": "Lehilahy mahery",
+     "phon": "gibor"
+    },
+    {
+     "he": "עֵץ",
+     "mg": "Hazo",
+     "phon": "ets"
+    },
+    {
+     "he": "גְּלִידָה",
+     "mg": "Fanalamamy, gilasy",
+     "phon": "glidah"
+    },
+    {
+     "he": "לְהַבְטִיחַ",
+     "mg": "Mampanantena",
+     "phon": "lehavtiach"
+    }
+   ]
+  },
+  {
+   "n": 3,
+   "he_title": "יָפָה מְסַדֶּרֶת אֶת הַצַּעֲצוּעִים שֶׁלָּהּ",
+   "mg_title": "Mampirina | Mandamina ireo kilalaony i Yafah",
+   "he_text": "הַחֶדֶר שֶׁל יָפָה מָלֵא בְּחֵפָצִים. הַצַּעֲצוּעִים מְפֻזָּרִים עַל הָרִצְפָּה. אִמָּא מְבַקֶּשֶׁת לְסַדֵּר. יָפָה לוֹקַחַת אֶת אַרְגַּז הַפְּלַסְטִיק. הִיא מְרִימָה אֶת הַקֻּבִּיּוֹת. הַדֻּבִּי חוֹזֵר לַמַּדָּף. הַמְּכוֹנִיּוֹת נִכְנָסוֹת לַקֻּפְסָה. יָפָה מוֹצֵאת פָּזֶל חָסֵר. הִיא מְחַפֶּשֶׂת אֶת הַחֵלֶק הָאַחֲרוֹן. הִנֵּה הוּא, מִתַּחַת לַשֻּׁלְחָן! הַצְּבָעִים חוֹזְרִים לַקַּלְמָר. הַדַּפִּים מֻנָּחִים בַּמְּגֵרָה. הַכַּדּוּר בַּפִּנָּה שֶׁל הַחֶדֶר. יָפָה מְסַדֶּרֶת אֶת הַבֻּבּוֹת בְּשׁוּרָה. עַכְשָׁו אֶפְשָׁר לִרְאוֹת אֶת הַשָּׁטִיחַ. הַשָּׁטִיחַ צִבְעוֹנִי וְרַךְ. יָפָה מַרְגִּישָׁה גֵּאָה בְּעַצְמָהּ. הַחֶדֶר נָקִי וּמְסֻדָּר. אִמָּא נוֹתֶנֶת לָהּ נְשִׁיקָה. \"תּוֹדָה, יָפָה, עָשִׂית עֲבוֹדָה טוֹבָה\".",
+   "mg_text": "Feno entana ny efitranon’i Yafah. Miparitaka eny amin’ny gorodona ireo kilalao. Miangavy fampirimana i Neny. Maka baka plastika i Yafah. Manangona ireo gaoba izy. Averina eny amin’ny talantalana ny orsa voron-damba. Aiditra anaty boaty ireo fiarakodia. Mahita piozila banga i Yafah. Mitady ny ampahany farany izy. Indro ilay izy, fa eo ambany latabatra ! Averina anaty fitoeram-penina ireo pensily miloko. Avela ho anaty vata sarihana ireo takelaka. Ny baolina ery an-joron’ny efitrano. Mampirina ireo saribakoly ho mitadahatra | manaraka andalana i Yafah. Ankehitriny, azo atao ny mijery ny karipetra. Miloko sy malefaka ilay karipetra. Mahatsapa ho mirehareha amin’ny tenany i Yafah. Madio sy voalamina ny efitrano. Manome oroka azy i Neny. \"Misaotra i Yafah an, fa nanao asa mahafinaritra ianao\".",
+   "phon_title": "yafah mesaderet et hatsaatsuim shelah",
+   "phon_text": "hacheder shel yafah male bachafatsim. hatsaatsuim mefuzarim al haritspah. ima mevaqeshet lesader. yafah loqachat et argaz haplastiq. hi merimah et haqubiyot. hadibi chozer lamadaf. hamekhoniyot nikhnasot laqufsot. yafah motset pazel chaser. hi mechapeset et hacheleq haacharon. hineh hu, mitachat lashulchan ! hatsvaim chozrim laqalmar. hadapim munachim bamegerah. hakadur bapinah shel hacheder. yafah mesaderet et habubot beshurah. akhshav efshar lirot et hashatiach. hashatiach tsiveoni verakh. yafah margishah geah beatsmah. hacheder naqi umesudar. ima notenet lah neshiqah. ‘’todah, yafah, asita avodah tovah’’.",
+   "vocabulaire": [
+    {
+     "he": "חֵלֶק",
+     "mg": "Ampaha / Fizarana",
+     "phon": "cheleq"
+    },
+    {
+     "he": "צַעֲצוּעַ",
+     "mg": "Kilalao",
+     "phon": "tsaatsua"
+    },
+    {
+     "he": "דַּף",
+     "mg": "Takelaka / Pejy",
+     "phon": "daf"
+    },
+    {
+     "he": "לְסַדֵּר",
+     "mg": "Mampirina / Mandamina",
+     "phon": "lesader"
+    },
+    {
+     "he": "כַּדּוּר",
+     "mg": "Baolina",
+     "phon": "kadur"
+    },
+    {
+     "he": "מְפֻזָּר",
+     "mg": "Miparitadritaka",
+     "phon": "mefuzar"
+    },
+    {
+     "he": "פִּנָּה",
+     "mg": "Zoro",
+     "phon": "pinah"
+    },
+    {
+     "he": "אַרְגַּז",
+     "mg": "Kesy / Baka / Vata kely",
+     "phon": "argaz"
+    },
+    {
+     "he": "שׁוּרָה",
+     "mg": "Andalana",
+     "phon": "shurah"
+    },
+    {
+     "he": "לְהָרִים",
+     "mg": "Mampiakatra / Manangona",
+     "phon": "leharim"
+    },
+    {
+     "he": "שָׁטִיחַ",
+     "mg": "Karipetra",
+     "phon": "shatiach"
+    },
+    {
+     "he": "קוּבִּיָּה",
+     "mg": "Gaoba",
+     "phon": "qubiyah"
+    },
+    {
+     "he": "גֵּאֶה",
+     "mg": "Mirehareha",
+     "phon": "geeh"
+    },
+    {
+     "he": "דֻּבִּי",
+     "mg": "Orsa voron-damba",
+     "phon": "dubi"
+    },
+    {
+     "he": "נָקִי",
+     "mg": "Madio",
+     "phon": "naqi"
+    },
+    {
+     "he": "מְכוֹנִית",
+     "mg": "Fiarakodia",
+     "phon": "mekhonit"
+    },
+    {
+     "he": "נְשִׁיקָה",
+     "mg": "Oroka",
+     "phon": "neshiqah"
+    },
+    {
+     "he": "קֻפְסָה",
+     "mg": "Boaty",
+     "phon": "qusfah"
+    },
+    {
+     "he": "עֲבוֹדָה",
+     "mg": "Asa",
+     "phon": "avodah"
+    },
+    {
+     "he": "פָּזֶל",
+     "mg": "Piozila",
+     "phon": "pazel"
+    }
+   ]
+  },
+  {
+   "n": 4,
+   "he_title": "שְׁעַת הָאַמְבַּטְיָה הַמַּצְחִיקָה",
+   "mg_title": "Oran’ny fandroana mampihomehy",
+   "he_text": "הָאַמְבַּטְיָה מְלֵאָה בְּמַיִם חַמִּים. יָרֶד נִכְנָס פְּנִימָה בִּקְפִיצָה. יֵשׁ הַרְבֵּה קֶצֶף לָבָן. יָרֶד מֵשִׂים קֶצֶף עַל הָרֹאשׁ. \"תִּרְאוּ, יֵשׁ לִי זָקָן!\", הוּא צוֹחֵק. הַבַּרְוָז הַצָּהֹב צָף עַל הַמַּיִם. הַבַּרְוָז עוֹשֶׂה \"קְוָאק קְוָאק\". יָפָה מַשְׁפִּיצָה מַיִם בִּזְהִירוּת. הַסַּבּוֹן מֵרִיחַ כְּמוֹ פְּרָחִים. הַשַּׁמְפּוֹ לֹא שׂוֹרֵף בָּעֵינַיִם. אֲנַחְנוּ מְשַׂחְקִים עִם סְפִינָה קְטַנָּה. הַמַּיִם הוֹפְכִים לִכְחֻלִּים עִם צֶבַע מְיֻחָד. זֶה מַמָּשׁ כְּמוֹ בַּיָּם. אִמָּא מְבִיאָה מַגֶּבֶת גְּדוֹלָה. הַמַּגֶּבֶת רַכָּה וּנְעִימָה. יָרֶד יוֹצֵא מֵהַמַּיִם וּמִתְיַבֵּשׁ. הָעוֹר שֶׁלּוֹ נָקִי וַחֲלַקְלַק. הַמַּרְאָה מְכֻסָּה בְּאֵדִים. אֲנַחְנוּ לוֹבְשִׁים בְּגָדִים נְקִיִּים. הָאַמְבַּטְיָה הָיְתָה כֵּיף חַיִּים.",
+   "mg_text": "Feno rano mafana ny kovetabe fandroana. Miditra ao anatiny amin’ny fitsambikinana i Yared. Indro fa be ny roatra fotsy. Manisy roatra amin’ny lohany i Yared. \"Jereonareo, fa misy somotra aho !\", sady mihomehy izy. Mitsingevana ambony rano ny ganagana mavo. Manao hoe \"Goak, Goak\" ilay ganagana. Mikodaona | Mampipiritika ny rano amim-pitandremana i Yafah. Misy hanitra toy ny voninkazo ilay savony. Tsy manindrona maso ny shampooing. Milalao lakana kely izahay. Miova ho manga miaraka amin’ny loko miavaka ny rano. Ohatra ny tena any an-dranomasina ilay izy. Mitondra lamba lehibe famaohana i Neny. Malefaka sy mahafinaritra ilay lamba famahaona. Mivoaka miala ny rano i Yared ary manamaina ny tenany. Madio sy malamalama ny hodiny. Rakotra entona ny fitaratra fizahana. Manao akanjo madio izahay. Fahafinaretan’ny aina ny fandroana.",
+   "phon_title": "sheat haambatyah hamatschiqah",
+   "phon_text": "haambatyah meleah bemayim chamim. yared nikhnas pnimah biqfitsah. yesh harbeh qetsef lavan. yared mesim qetsef al harosh. ‘’tiru, yesh li zaqan !’’, hu tsocheq. habarvaz hatsahov tsaf al hamayim. habarvaz oseh ‘’qwaq qwaq’’. yafah mashpitsah mayim bizhirut. hasabon meriach kmo prachim. hashampo lo soref baeynayim. anachnu mesachaqim im sfinah qtanah. hamayim hofkhim likhchulim im tseva meyuchad. zeh mamash kmo bayam. ima meviah magevet gdolah. hamagevet rakah uneimah. yared yotse mehamayim umityabesh. haor shelo naqi vachalaqlaq. hamarah mekhusah beedim. anachnu lovshim bgadim neqiim. haambatyah hayetah keyf chayim.",
+   "vocabulaire": [
+    {
+     "he": "שַׁמְפּוֹ",
+     "mg": "Shampooing",
+     "phon": "shampo"
+    },
+    {
+     "he": "אַמְבַּטְיָה",
+     "mg": "Fandroana / Kovetabe fandroana",
+     "phon": "ambatiah"
+    },
+    {
+     "he": "לִשְׂרֹף",
+     "mg": "Mandoro / Manindrona",
+     "phon": "lisrof"
+    },
+    {
+     "he": "קֶצֶף",
+     "mg": "Roatra",
+     "phon": "qetsef"
+    },
+    {
+     "he": "סְפִינָה",
+     "mg": "Lakana",
+     "phon": "sfinah"
+    },
+    {
+     "he": "רֹאשׁ",
+     "mg": "Loha",
+     "phon": "rosh"
+    },
+    {
+     "he": "יָם",
+     "mg": "Ranomasina",
+     "phon": "yam"
+    },
+    {
+     "he": "זָקָן",
+     "mg": "Somotra",
+     "phon": "zaqan"
+    },
+    {
+     "he": "מַגֶּבֶת",
+     "mg": "Lamba famaohana",
+     "phon": "magevet"
+    },
+    {
+     "he": "בַּרְוָז",
+     "mg": "Ganagana",
+     "phon": "barvaz"
+    },
+    {
+     "he": "לְהִתְיַבֵּשׁ",
+     "mg": "Manamaina ny tena",
+     "phon": "lehityabesh"
+    },
+    {
+     "he": "צָהֹב",
+     "mg": "Mavo",
+     "phon": "tsahov"
+    },
+    {
+     "he": "עוֹר",
+     "mg": "Hoditra",
+     "phon": "or"
+    },
+    {
+     "he": "לָצוּף",
+     "mg": "Mitsingevana",
+     "phon": "latsuf"
+    },
+    {
+     "he": "מַרְאָה",
+     "mg": "Fitaratra fizahana",
+     "phon": "marah"
+    },
+    {
+     "he": "לְהַשְׁפִּיץ",
+     "mg": "Mikodaona / Mampipiritika",
+     "phon": "lehashpits"
+    },
+    {
+     "he": "אֵדִים",
+     "mg": "Entona",
+     "phon": "edim"
+    },
+    {
+     "he": "סַבּוֹן",
+     "mg": "Savony",
+     "phon": "sabon"
+    },
+    {
+     "he": "כֵּיף",
+     "mg": "Mahafinaritra / Fahafinaretana",
+     "phon": "keyf"
+    },
+    {
+     "he": "פֶּרַח",
+     "mg": "Voninkazo",
+     "phon": "perach"
+    }
+   ]
+  },
+  {
+   "n": 5,
+   "he_title": "סִפּוּר לִפְנֵי הַשֵּׁנָה",
+   "mg_title": "Tantara mialohan’ny matory",
+   "he_text": "הַלַּיְלָה יָרַד עַל הַבַּיִת. הַכּוֹכָבִים מְנַצְנְצִים בַּחוּץ. יָרֶד וְיָפָה בַּמִּטּוֹת שֶׁלָּהֶם. אַבָּא יוֹשֵׁב בֵּינֵיהֶם. הוּא מַחֲזִיק סֵפֶר גָּדוֹל. \"אֵיזֶה סִפּוּר תִּרְצוּ הַלַּיְלָה?\" הֵם בּוֹחֲרִים סִפּוּר עַל דְּרָקוֹן. הַדְּרָקוֹן בַּסִּפּוּר הוּא חָבֵרִי. אַבָּא קוֹרֵא בְּקוֹל נָמוּךְ וְרָגוּעַ. יָפָה מַקְשִׁיבָה וְעוֹצֶמֶת עֵינַיִם. הַסִּפּוּר לוֹקֵחַ אוֹתָם לְעוֹלָם קָסוּם. יֵשׁ שָׁם טִיּוּלִים עַל עֲנָנִים. הַמַּלְכָּה גָּרָה בְּאַרְמוֹן מִזָּהָב. יָרֶד מַתְחִיל לְהֵרָדֵם. אַבָּא סוֹגֵר אֶת הַסֵּפֶר בְּשֶׁקֶט. הוּא מְכַסֶּה אוֹתָם בַּשְּׂמִיכָה. הוּא מְכַבֶּה אֶת הָאוֹר הַקָּטָן. \"לַיְלָה טוֹב, חֲמוּדִים שֶׁלִּי\". הַבַּיִת שָׁקֵט וְנָעִים. חֲלוֹמוֹת פָּז לְכֻלָּם.",
+   "mg_text": "Milatsaka ho amin’ny trano ny alina. Mihalontralona ao ivelany ireo kintana. Eny am-pandrian’izy ireo avy i Yared sy i Yafah. Mipetraka anelanelan’izy ireo i Dada. Mihazona boky lehibe izy. \"Tantara inona no hatao ho anareo izao alina izao ?\" Misafidy tantara momba ny dragona iray izy ireo. Ilay dragona ao amin’ny tantara dia fanao ho namana. Mamaky amin’ny feo iva sy tony i Dada. Manongilan-tsofina i Yafah ary manakipy ireo masony. Mitondra azy ireo ho any amin’ny tontolon’ny majika ilay tantara. Misy fandehanana mitsangatsangana eny ambony rahona any. Ny mpanjakavavy dia monina ao amin’ny lapa vita amin’ny volamena. Manomboka raiki-tory i Yared. Manakobona ny boky amim-pahanginana i Dada. Mandrakotra lamba firakotra azy ireo izy. Vonoiny ny jiro kely. \"Soavà ny alina, ry mahate ho tiako isany\". Tony sy mahafinaritra ny trano. Manofisà mamy | volamena tsara ny rehetra.",
+   "phon_title": "sipur lifney hashenah",
+   "phon_text": "halaylah yarad al habayit. hakokhavim menatsnetsim bachuts. yared veyafah bamitot shelahem. aba yoshev beyneyhem. hu machziq sefer gadol. ‘’eyzeh sipur tirtsu halaylah ?’’ hem bocharim sipur al draqon. hadraqon basipur hu chaveri. aba qore beqol namukh veragua. yafah maqshivah veotsemet eynayim. hasipur loqeach otam leolam qasum. yesh sham tiulim al ananim. hamalkah garag bearmon mizahav. yared matchil leheradem. aba soger et hasefer besheqet. hu mekhaseh otam basmikhah. hu mekhabeh et haor haqatan. ‘’layelah tov, chamudim sheli’’. habayit shaqet venaim. chalomot paz lekhulam.",
+   "vocabulaire": [
+    {
+     "he": "עָנָן",
+     "mg": "Rahona",
+     "phon": "anan"
+    },
+    {
+     "he": "לַיְלָה",
+     "mg": "Alina",
+     "phon": "laylah"
+    },
+    {
+     "he": "מַלְכָּה",
+     "mg": "Mpanjakavavy",
+     "phon": "malkah"
+    },
+    {
+     "he": "כּוֹכָב",
+     "mg": "Kintana",
+     "phon": "kokhav"
+    },
+    {
+     "he": "אַרְמוֹן",
+     "mg": "Lapa",
+     "phon": "armon"
+    },
+    {
+     "he": "סִפּוּר",
+     "mg": "Tantara",
+     "phon": "sipur"
+    },
+    {
+     "he": "זָהָב",
+     "mg": "Volamena",
+     "phon": "zahav"
+    },
+    {
+     "he": "לִקְרוֹא",
+     "mg": "Mamaky (teny, soratra)",
+     "phon": "liqro"
+    },
+    {
+     "he": "לְהֵרָדֵם",
+     "mg": "Raiki-tory",
+     "phon": "leheradem"
+    },
+    {
+     "he": "קוֹל",
+     "mg": "Feo",
+     "phon": "qol"
+    },
+    {
+     "he": "שֶׁקֶט",
+     "mg": "Fahanginana",
+     "phon": "sheqet"
+    },
+    {
+     "he": "רָגוּעַ",
+     "mg": "Tony",
+     "phon": "ragua"
+    },
+    {
+     "he": "לְכַבּוֹת",
+     "mg": "Mamono (jiro, afo, vata fahitalavitra)",
+     "phon": "lekhabot"
+    },
+    {
+     "he": "לְהַקְשִׁיב",
+     "mg": "Manongilan-tsofina / Mihaino",
+     "phon": "lehaqshiv"
+    },
+    {
+     "he": "חָמוּד",
+     "mg": "Mahate ho tia / Malala",
+     "phon": "chamud"
+    },
+    {
+     "he": "לַעֲצֹם עֵינַיִם",
+     "mg": "Manakipy maso",
+     "phon": "laatsom eynayim"
+    },
+    {
+     "he": "חֲלוֹם",
+     "mg": "Nofy",
+     "phon": "chalom"
+    },
+    {
+     "he": "עוֹלָם",
+     "mg": "Tontolo",
+     "phon": "olam"
+    },
+    {
+     "he": "פָּז",
+     "mg": "Volamena tsara (ilazana ny hoe : nofy mamy)",
+     "phon": "paz"
+    },
+    {
+     "he": "קָסוּם",
+     "mg": "Majika",
+     "phon": "qasum"
+    }
+   ]
+  }
+ ]
+}

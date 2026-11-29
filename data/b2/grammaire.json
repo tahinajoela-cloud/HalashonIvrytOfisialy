@@ -1,0 +1,1276 @@
+{
+ "niveau": "B2",
+ "type": "grammaire",
+ "lessons": [
+  {
+   "n": 1,
+   "title_raw": "שִׁעוּר 1 : Le nom הַשֵּׁם",
+   "title_fr": "Le nom הַשֵּׁם",
+   "sections": [
+    {
+     "n": 1,
+     "titre": "Introduction et description de la leçon מָבוֹא וְתֵאוּר",
+     "titre_raw": "1) Introduction et description de la leçon מָבוֹא וְתֵאוּר",
+     "tables": [
+      [
+       [
+        "N°",
+        "Traduction française",
+        "Texte hébreu"
+       ],
+       [
+        "1",
+        "Le nom est un mot qui désigne une personne, un lieu ou une chose.",
+        "הַשֵּׁם הוּא מִלָּה שֶׁמְּסַמֶּנֶת אָדָם, מָקוֹם אוֹ דָּבָר."
+       ],
+       [
+        "2",
+        "Le nom peut être masculin ou féminin.",
+        "הַשֵּׁם יָכוֹל לִהְיוֹת זָכָר אוֹ נְקֵבָה."
+       ],
+       [
+        "3",
+        "Le nom peut être singulier, duel ou pluriel.",
+        "הַשֵּׁם יָכוֹל לִהְיוֹת יָחִיד, זוּגִי אוֹ רַבִּים."
+       ],
+       [
+        "4",
+        "Le nom peut être absolu ou construit.",
+        "הַשֵּׁם יָכוֹל לִהְיוֹת מֻחְלָט אוֹ נִסְמָךְ."
+       ],
+       [
+        "5",
+        "Le nom reçoit des suffixes de possession.",
+        "הַשֵּׁם מְקַבֵּל סוֹפִיּוֹת שֶׁל שַׁיָּכוּת."
+       ],
+       [
+        "6",
+        "Le nom vient avec le hé de détermination pour marquer le défini.",
+        "הַשֵּׁם בָּא עִם הֵא הַיְדִיעָה לְסִמּוּן יִדּוּעַ."
+       ],
+       [
+        "7",
+        "Le nom change dans la flexion selon le genre et le nombre.",
+        "הַשֵּׁם מִשְׁתַּנֶּה בַּנְּטִיָּה לְפִי הַמִּין וְהַמִּסְפָּר."
+       ],
+       [
+        "8",
+        "Il y a des noms substantifs et des noms adjectifs.",
+        "יֵשׁ שֵׁמוֹת עֶצֶם וְיֵשׁ שֵׁמוֹת תֹּאַר."
+       ],
+       [
+        "9",
+        "Le nom est le fondement de la phrase en hébreu.",
+        "הַשֵּׁם הוּא יְסוֹד הַמִּשְׁפָּט בָּעִבְרִית."
+       ],
+       [
+        "10",
+        "Le nom en hébreu ne change pas selon le cas.",
+        "הַשֵּׁם בָּעִבְרִית אֵינוֹ מִשְׁתַּנֶּה לְפִי הַמִּקְרֶה."
+       ]
+      ]
+     ],
+     "type": "introduction"
+    },
+    {
+     "n": 2,
+     "titre": "Tableau complet des exemples, déclinaisons ou conjugaisons לוּחַ וּנְטִיָּה",
+     "titre_raw": "2) Tableau complet des exemples, déclinaisons ou conjugaisons לוּחַ וּנְטִיָּה",
+     "tables": [
+      [
+       [
+        "Traduction française",
+        "Analyse / Translittération",
+        "Texte hébreu"
+       ],
+       [
+        "roi",
+        "melek, masculin singulier absolu",
+        "מֶלֶךְ"
+       ],
+       [
+        "reine",
+        "malkāh, féminin singulier",
+        "מַלְכָּה"
+       ],
+       [
+        "rois",
+        "melākhîm, masculin pluriel",
+        "מְלָכִים"
+       ],
+       [
+        "reines",
+        "melākhôt, féminin pluriel",
+        "מְלָכוֹת"
+       ],
+       [
+        "le roi",
+        "hammelek, défini",
+        "הַמֶּלֶךְ"
+       ],
+       [
+        "roi des rois",
+        "melek hammēlākhîm, construit",
+        "מֶלֶךְ הַמְּלָכִים"
+       ],
+       [
+        "maison",
+        "bayit, masculin singulier",
+        "בַּיִת"
+       ],
+       [
+        "maison de",
+        "bêt, construit",
+        "בֵּית"
+       ],
+       [
+        "femme",
+        "ʾiššāh, féminin singulier",
+        "אִשָּׁה"
+       ],
+       [
+        "femmes",
+        "nāšîm, féminin pluriel",
+        "נָשִׁים"
+       ],
+       [
+        "livre",
+        "sêp̄er, masculin singulier",
+        "סֵפֶר"
+       ],
+       [
+        "livres",
+        "sep̄ārîm, masculin pluriel",
+        "סְפָרִים"
+       ]
+      ]
+     ],
+     "type": "tableau"
+    },
+    {
+     "n": 3,
+     "titre": "Exercice sous forme de questions-réponses תַּרְגִּיל: שְׁאֵלוֹת וּתְשׁוּבוֹת",
+     "titre_raw": "3) Exercice sous forme de questions-réponses תַּרְגִּיל: שְׁאֵלוֹת וּתְשׁוּבוֹת",
+     "tables": [
+      [
+       [
+        "N°",
+        "Traduction française",
+        "Texte hébreu"
+       ],
+       [
+        "1",
+        "Question : Qu'est-ce qu'un nom ?",
+        "שְׁאֵלָה: מָה הוּא שֵׁם?"
+       ],
+       [
+        "•",
+        "Réponse : Un nom est un mot qui désigne une personne, un lieu ou une chose.",
+        "תְּשׁוּבָה: שֵׁם הוּא מִלָּה שֶׁמְּסַמֶּנֶת אָדָם, מָקוֹם אוֹ דָּבָר."
+       ],
+       [
+        "2",
+        "Question : Quels genres le nom a-t-il ?",
+        "שְׁאֵלָה: אֵילוּ מִינִים יֵשׁ לַשֵּׁם?"
+       ],
+       [
+        "•",
+        "Réponse : Il y a le masculin et le féminin.",
+        "תְּשׁוּבָה: יֵשׁ זָכָר וּנְקֵבָה."
+       ],
+       [
+        "3",
+        "Question : Comment marque-t-on le défini ?",
+        "שְׁאֵלָה: אֵיךְ מְסַמְּנִים יִדּוּעַ?"
+       ],
+       [
+        "•",
+        "Réponse : On marque le défini par le hé de détermination.",
+        "תְּשׁוּבָה: מְסַמְּנִים יִדּוּעַ בְּהֵא הַיְדִיעָה."
+       ],
+       [
+        "4",
+        "Question : Qu'est-ce qu'un nom construit ?",
+        "שְׁאֵלָה: מָה הוּא שֵׁם נִסְמָךְ?"
+       ],
+       [
+        "•",
+        "Réponse : Un nom construit est un nom devant un autre nom.",
+        "תְּשׁוּבָה: שֵׁם נִסְמָךְ הוּא שֵׁם לִפְנֵי שֵׁם אַחֵר."
+       ],
+       [
+        "5",
+        "Question : Donne un exemple de nom féminin.",
+        "שְׁאֵלָה: תֵּן דֻּגְמָה לְשֵׁם נְקֵבָה."
+       ],
+       [
+        "•",
+        "Réponse : אִשָּׁה est un nom féminin.",
+        "תְּשׁוּבָה: אִשָּׁה הִיא שֵׁם נְקֵבָה."
+       ]
+      ]
+     ],
+     "type": "exercice"
+    },
+    {
+     "n": 4,
+     "titre": "5 versets bibliques à retenir פְּסוּקִים לְשִׁנּוּן",
+     "titre_raw": "4) 5 versets bibliques à retenir פְּסוּקִים לְשִׁנּוּן",
+     "tables": [
+      [
+       [
+        "Référence",
+        "Traduction française",
+        "Verset hébreu"
+       ],
+       [
+        "Genèse 1,1",
+        "Au commencement, Dieu créa le ciel et la terre.",
+        "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ."
+       ],
+       [
+        "Genèse 1,27",
+        "Dieu créa l'homme.",
+        "וַיִּבְרָא אֱלֹהִים אֶת־הָאָדָם."
+       ],
+       [
+        "Genèse 2,23",
+        "Cette fois, c'est l'os de mes os et la chair de ma chair.",
+        "זֹאת הַפַּעַם עֶצֶם מֵעֲצָמַי וּבָשָׂר מִבְּשָׂרִי."
+       ],
+       [
+        "Psaume 23,1",
+        "L'Éternel est mon berger, je ne manquerai de rien.",
+        "יְהוָה רֹעִי לֹא אֶחְסָר."
+       ],
+       [
+        "Deutéronome 6,5",
+        "Tu aimeras l'Éternel, ton Dieu, de tout ton cœur.",
+        "וְאָהַבְתָּ אֵת יְהוָה אֱלֹהֶיךָ בְּכָל־לְבָבְךָ."
+       ]
+      ]
+     ],
+     "type": "versets"
+    }
+   ],
+   "title_fr_clean": "Le nom",
+   "he_title": "הַשֵּׁם"
+  },
+  {
+   "n": 2,
+   "title_raw": "שִׁעוּר 2 : Masculin et féminin הַזָּכָר וְהַנְּקֵבָה",
+   "title_fr": "Masculin et féminin הַזָּכָר וְהַנְּקֵבָה",
+   "sections": [
+    {
+     "n": 1,
+     "titre": "Introduction et description de la leçon מָבוֹא וְתֵאוּר",
+     "titre_raw": "1) Introduction et description de la leçon מָבוֹא וְתֵאוּר",
+     "tables": [
+      [
+       [
+        "N°",
+        "Traduction française",
+        "Texte hébreu"
+       ],
+       [
+        "1",
+        "En hébreu, il y a deux genres : masculin et féminin.",
+        "בָּעִבְרִית יֵשׁ שְׁנֵי מִינִים: זָכָר וּנְקֵבָה."
+       ],
+       [
+        "2",
+        "Il n'y a pas de genre neutre en hébreu.",
+        "אֵין מִין סְתָמִי בָּעִבְרִית."
+       ],
+       [
+        "3",
+        "Le masculin est le plus souvent la forme de base.",
+        "הַזָּכָר הוּא הַצּוּרָה הַבְּסִיסִית לָרֹב."
+       ],
+       [
+        "4",
+        "Le féminin est le plus souvent marqué par un tav ou un hé.",
+        "הַנְּקֵבָה מְסֻמֶּנֶת לָרֹב בְּתָו אוֹ בְּהֵא."
+       ],
+       [
+        "5",
+        "La terminaison ־ָה marque le féminin.",
+        "הַסִּיֹּמֶת ־ָה מְסַמֶּנֶת נְקֵבָה."
+       ],
+       [
+        "6",
+        "La terminaison ־ֶת marque aussi le féminin.",
+        "הַסִּיֹּמֶת ־ֶת מְסַמֶּנֶת גַּם נְקֵבָה."
+       ],
+       [
+        "7",
+        "Il y a des noms masculins avec une terminaison féminine.",
+        "יֵשׁ שֵׁמוֹת זְכָרִים עִם סִיֹּמֶת נְקֵבָה."
+       ],
+       [
+        "8",
+        "Il y a des noms féminins sans terminaison spéciale.",
+        "יֵשׁ שֵׁמוֹת נְקֵבוֹת בְּלִי סִיֹּמֶת מְיֻחֶדֶת."
+       ],
+       [
+        "9",
+        "L'adjectif s'accorde avec le nom en genre.",
+        "הַתֹּאַר מִתְאִים לַשֵּׁם בְּמִין."
+       ],
+       [
+        "10",
+        "Le verbe s'accorde avec le sujet en genre.",
+        "הַפֹּעַל מִתְאִים לַנּוֹשֵׂא בְּמִין."
+       ]
+      ]
+     ],
+     "type": "introduction"
+    },
+    {
+     "n": 2,
+     "titre": "Tableau complet des exemples, déclinaisons ou conjugaisons לוּחַ וּנְטִיָּה",
+     "titre_raw": "2) Tableau complet des exemples, déclinaisons ou conjugaisons לוּחַ וּנְטִיָּה",
+     "tables": [
+      [
+       [
+        "Traduction française",
+        "Analyse / Translittération",
+        "Texte hébreu"
+       ],
+       [
+        "fils",
+        "bên, masculin",
+        "בֵּן"
+       ],
+       [
+        "fille",
+        "bat, féminin",
+        "בַּת"
+       ],
+       [
+        "roi",
+        "melek, masculin",
+        "מֶלֶךְ"
+       ],
+       [
+        "reine",
+        "malkāh, féminin",
+        "מַלְכָּה"
+       ],
+       [
+        "père",
+        "ʾāv, masculin",
+        "אָב"
+       ],
+       [
+        "mère",
+        "ʾêm, féminin",
+        "אֵם"
+       ],
+       [
+        "homme",
+        "ʾîš, masculin",
+        "אִישׁ"
+       ],
+       [
+        "femme",
+        "ʾiššāh, féminin",
+        "אִשָּׁה"
+       ],
+       [
+        "bon",
+        "ṭôv, masculin",
+        "טוֹב"
+       ],
+       [
+        "bonne",
+        "ṭôvāh, féminin",
+        "טוֹבָה"
+       ],
+       [
+        "grand",
+        "gādôl, masculin",
+        "גָּדוֹל"
+       ],
+       [
+        "grande",
+        "gedôlāh, féminin",
+        "גְּדוֹלָה"
+       ]
+      ]
+     ],
+     "type": "tableau"
+    },
+    {
+     "n": 3,
+     "titre": "Exercice sous forme de questions-réponses תַּרְגִּיל: שְׁאֵלוֹת וּתְשׁוּבוֹת",
+     "titre_raw": "3) Exercice sous forme de questions-réponses תַּרְגִּיל: שְׁאֵלוֹת וּתְשׁוּבוֹת",
+     "tables": [
+      [
+       [
+        "N°",
+        "Traduction française",
+        "Texte hébreu"
+       ],
+       [
+        "1",
+        "Question : Combien de genres y a-t-il en hébreu ?",
+        "שְׁאֵלָה: כַּמָּה מִינִים יֵשׁ בָּעִבְרִית?"
+       ],
+       [
+        "•",
+        "Réponse : Il y a deux genres : masculin et féminin.",
+        "תְּשׁוּבָה: יֵשׁ שְׁנֵי מִינִים: זָכָר וּנְקֵבָה."
+       ],
+       [
+        "2",
+        "Question : Comment marque-t-on le féminin ?",
+        "שְׁאֵלָה: אֵיךְ מְסַמְּנִים נְקֵבָה?"
+       ],
+       [
+        "•",
+        "Réponse : On marque le féminin par un tav ou un hé.",
+        "תְּשׁוּבָה: מְסַמְּנִים נְקֵבָה בְּתָו אוֹ בְּהֵא."
+       ],
+       [
+        "3",
+        "Question : Quel est le féminin de « roi » ?",
+        "שְׁאֵלָה: מָה הַנְּקֵבָה שֶׁל מֶלֶךְ?"
+       ],
+       [
+        "•",
+        "Réponse : Le féminin de « roi » est « reine ».",
+        "תְּשׁוּבָה: הַנְּקֵבָה שֶׁל מֶלֶךְ הִיא מַלְכָּה."
+       ],
+       [
+        "4",
+        "Question : Quel est le féminin de « bon » ?",
+        "שְׁאֵלָה: מָה הַנְּקֵבָה שֶׁל טוֹב?"
+       ],
+       [
+        "•",
+        "Réponse : Le féminin de « bon » est « bonne ».",
+        "תְּשׁוּבָה: הַנְּקֵבָה שֶׁל טוֹב הִיא טוֹבָה."
+       ],
+       [
+        "5",
+        "Question : Tout nom en ־ָה est-il féminin ?",
+        "שְׁאֵלָה: הַאִם כָּל־שֵׁם עִם ־ָה הוּא נְקֵבָה?"
+       ],
+       [
+        "•",
+        "Réponse : Pas toujours, il y a des exceptions.",
+        "תְּשׁוּבָה: לֹא תָּמִיד, יֵשׁ יוֹצְאֵי דֹּפֶן."
+       ]
+      ]
+     ],
+     "type": "exercice"
+    },
+    {
+     "n": 4,
+     "titre": "5 versets bibliques à retenir פְּסוּקִים לְשִׁנּוּן",
+     "titre_raw": "4) 5 versets bibliques à retenir פְּסוּקִים לְשִׁנּוּן",
+     "tables": [
+      [
+       [
+        "Référence",
+        "Traduction française",
+        "Verset hébreu"
+       ],
+       [
+        "Genèse 1,27",
+        "Mâle et femelle, il les créa.",
+        "זָכָר וּנְקֵבָה בָּרָא אֹתָם."
+       ],
+       [
+        "Genèse 2,23",
+        "Celle-ci sera appelée femme, car elle a été prise de l'homme.",
+        "לְזֹאת יִקָּרֵא אִשָּׁה כִּי מֵאִישׁ לֻקָחָה־זֹּאת."
+       ],
+       [
+        "Exode 20,12",
+        "Honore ton père et ta mère.",
+        "כַּבֵּד אֶת־אָבִיךָ וְאֶת־אִמֶּךָ."
+       ],
+       [
+        "Proverbes 31,10",
+        "Une femme vaillante, qui la trouvera ?",
+        "אֵשֶׁת־חַיִל מִי יִמְצָא."
+       ],
+       [
+        "Genèse 2,18",
+        "Je lui ferai une aide qui lui corresponde.",
+        "אֶעֱשֶׂה־לּוֹ עֵזֶר כְּנֶגְדּוֹ."
+       ]
+      ]
+     ],
+     "type": "versets"
+    }
+   ],
+   "title_fr_clean": "Masculin et féminin",
+   "he_title": "הַזָּכָר וְהַנְּקֵבָה"
+  },
+  {
+   "n": 3,
+   "title_raw": "שִׁעוּר 3 : Singulier et pluriel הַיָּחִיד וְהָרַבִּים",
+   "title_fr": "Singulier et pluriel הַיָּחִיד וְהָרַבִּים",
+   "sections": [
+    {
+     "n": 1,
+     "titre": "Introduction et description de la leçon מָבוֹא וְתֵאוּר",
+     "titre_raw": "1) Introduction et description de la leçon מָבוֹא וְתֵאוּר",
+     "tables": [
+      [
+       [
+        "N°",
+        "Traduction française",
+        "Texte hébreu"
+       ],
+       [
+        "1",
+        "Le nom peut être singulier ou pluriel.",
+        "הַשֵּׁם יָכוֹל לִהְיוֹת יָחִיד אוֹ רַבִּים."
+       ],
+       [
+        "2",
+        "Le singulier marque une seule chose.",
+        "הַיָּחִיד מְסַמֵּן דָּבָר אֶחָד."
+       ],
+       [
+        "3",
+        "Le pluriel marque deux ou plus.",
+        "הָרַבִּים מְסַמֵּן שְׁנַיִם אוֹ יוֹתֵר."
+       ],
+       [
+        "4",
+        "Le pluriel masculin est marqué par ־ִים.",
+        "הָרַבִּים הַזָּכָר מְסֻמָּן בְּ־ִים."
+       ],
+       [
+        "5",
+        "Le pluriel féminin est marqué par ־וֹת.",
+        "הָרַבִּים הַנְּקֵבָה מְסֻמָּן בְּ־וֹת."
+       ],
+       [
+        "6",
+        "Les voyelles du nom changent au pluriel.",
+        "הַתְּנוּעוֹת שֶׁל הַשֵּׁם מִשְׁתַּנּוֹת בָּרַבִּים."
+       ],
+       [
+        "7",
+        "L'adjectif s'accorde avec le nom en nombre.",
+        "הַתֹּאַר מִתְאִים לַשֵּׁם בְּמִסְפָּר."
+       ],
+       [
+        "8",
+        "Le verbe s'accorde avec le sujet en nombre.",
+        "הַפֹּעַל מִתְאִים לַנּוֹשֵׂא בְּמִסְפָּר."
+       ],
+       [
+        "9",
+        "Il y a des noms dont le pluriel n'est pas régulier.",
+        "יֵשׁ שֵׁמוֹת שֶׁהָרַבִּים שֶׁלָּהֶם אֵינוֹ סָדִיר."
+       ],
+       [
+        "10",
+        "Il y a des noms qui ne viennent qu'au pluriel.",
+        "יֵשׁ שֵׁמוֹת שֶׁבָּאִים רַק בָּרַבִּים."
+       ]
+      ]
+     ],
+     "type": "introduction"
+    },
+    {
+     "n": 2,
+     "titre": "Tableau complet des exemples, déclinaisons ou conjugaisons לוּחַ וּנְטִיָּה",
+     "titre_raw": "2) Tableau complet des exemples, déclinaisons ou conjugaisons לוּחַ וּנְטִיָּה",
+     "tables": [
+      [
+       [
+        "Traduction française",
+        "Analyse / Translittération",
+        "Texte hébreu"
+       ],
+       [
+        "roi",
+        "melek, singulier",
+        "מֶלֶךְ"
+       ],
+       [
+        "rois",
+        "melākhîm, pluriel masculin",
+        "מְלָכִים"
+       ],
+       [
+        "reine",
+        "malkāh, singulier féminin",
+        "מַלְכָּה"
+       ],
+       [
+        "reines",
+        "melākhôt, pluriel féminin",
+        "מְלָכוֹת"
+       ],
+       [
+        "maison",
+        "bayit, singulier",
+        "בַּיִת"
+       ],
+       [
+        "maisons",
+        "bāttîm, pluriel",
+        "בָּתִּים"
+       ],
+       [
+        "livre",
+        "sêp̄er, singulier",
+        "סֵפֶר"
+       ],
+       [
+        "livres",
+        "sep̄ārîm, pluriel",
+        "סְפָרִים"
+       ],
+       [
+        "femme",
+        "ʾiššāh, singulier féminin",
+        "אִשָּׁה"
+       ],
+       [
+        "femmes",
+        "nāšîm, pluriel féminin irrégulier",
+        "נָשִׁים"
+       ],
+       [
+        "jour",
+        "yôm, singulier",
+        "יוֹם"
+       ],
+       [
+        "jours",
+        "yāmîm, pluriel",
+        "יָמִים"
+       ]
+      ]
+     ],
+     "type": "tableau"
+    },
+    {
+     "n": 3,
+     "titre": "Exercice sous forme de questions-réponses תַּרְגִּיל: שְׁאֵלוֹת וּתְשׁוּבוֹת",
+     "titre_raw": "3) Exercice sous forme de questions-réponses תַּרְגִּיל: שְׁאֵלוֹת וּתְשׁוּבוֹת",
+     "tables": [
+      [
+       [
+        "N°",
+        "Traduction française",
+        "Texte hébreu"
+       ],
+       [
+        "1",
+        "Question : Comment forme-t-on le pluriel masculin ?",
+        "שְׁאֵלָה: אֵיךְ יוֹצְרִים רַבִּים זָכָר?"
+       ],
+       [
+        "•",
+        "Réponse : On forme le pluriel masculin avec ־ִים.",
+        "תְּשׁוּבָה: יוֹצְרִים רַבִּים זָכָר בְּ־ִים."
+       ],
+       [
+        "2",
+        "Question : Comment forme-t-on le pluriel féminin ?",
+        "שְׁאֵלָה: אֵיךְ יוֹצְרִים רַבִּים נְקֵבָה?"
+       ],
+       [
+        "•",
+        "Réponse : On forme le pluriel féminin avec ־וֹת.",
+        "תְּשׁוּבָה: יוֹצְרִים רַבִּים נְקֵבָה בְּ־וֹת."
+       ],
+       [
+        "3",
+        "Question : Quel est le pluriel de « roi » ?",
+        "שְׁאֵלָה: מָה הָרַבִּים שֶׁל מֶלֶךְ?"
+       ],
+       [
+        "•",
+        "Réponse : Le pluriel de « roi » est « rois ».",
+        "תְּשׁוּבָה: הָרַבִּים שֶׁל מֶלֶךְ הוּא מְלָכִים."
+       ],
+       [
+        "4",
+        "Question : Quel est le pluriel de « femme » ?",
+        "שְׁאֵלָה: מָה הָרַבִּים שֶׁל אִשָּׁה?"
+       ],
+       [
+        "•",
+        "Réponse : Le pluriel de « femme » est « femmes ».",
+        "תְּשׁוּבָה: הָרַבִּים שֶׁל אִשָּׁה הוּא נָשִׁים."
+       ],
+       [
+        "5",
+        "Question : Quel est le pluriel de « maison » ?",
+        "שְׁאֵלָה: מָה הָרַבִּים שֶׁל בַּיִת?"
+       ],
+       [
+        "•",
+        "Réponse : Le pluriel de « maison » est « maisons ».",
+        "תְּשׁוּבָה: הָרַבִּים שֶׁל בַּיִת הוּא בָּתִּים."
+       ]
+      ]
+     ],
+     "type": "exercice"
+    },
+    {
+     "n": 4,
+     "titre": "5 versets bibliques à retenir פְּסוּקִים לְשִׁנּוּן",
+     "titre_raw": "4) 5 versets bibliques à retenir פְּסוּקִים לְשִׁנּוּן",
+     "tables": [
+      [
+       [
+        "Référence",
+        "Traduction française",
+        "Verset hébreu"
+       ],
+       [
+        "Genèse 1,1",
+        "Au commencement, Dieu créa le ciel et la terre.",
+        "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ."
+       ],
+       [
+        "Genèse 1,26",
+        "Faisons l'homme à notre image.",
+        "נַעֲשֶׂה אָדָם בְּצַלְמֵנוּ."
+       ],
+       [
+        "Exode 20,2",
+        "Je suis l'Éternel, ton Dieu.",
+        "אָנֹכִי יְהוָה אֱלֹהֶיךָ."
+       ],
+       [
+        "Psaume 1,1",
+        "Heureux l'homme qui n'a pas marché.",
+        "אַשְׁרֵי־הָאִישׁ אֲשֶׁר לֹא הָלַךְ."
+       ],
+       [
+        "Genèse 12,2",
+        "Je ferai de toi une grande nation.",
+        "וְאֶעֶשְׂךָ לְגוֹי גָּדוֹל."
+       ]
+      ]
+     ],
+     "type": "versets"
+    }
+   ],
+   "title_fr_clean": "Singulier et pluriel",
+   "he_title": "הַיָּחִיד וְהָרַבִּים"
+  },
+  {
+   "n": 4,
+   "title_raw": "שִׁעוּר 4 : Le duel הַזּוּגִי",
+   "title_fr": "Le duel הַזּוּגִי",
+   "sections": [
+    {
+     "n": 1,
+     "titre": "Introduction et description de la leçon מָבוֹא וְתֵאוּר",
+     "titre_raw": "1) Introduction et description de la leçon מָבוֹא וְתֵאוּר",
+     "tables": [
+      [
+       [
+        "N°",
+        "Traduction française",
+        "Texte hébreu"
+       ],
+       [
+        "1",
+        "Le duel marque exactement deux.",
+        "הַזּוּגִי מְסַמֵּן שְׁנַיִם בְּדִיּוּק."
+       ],
+       [
+        "2",
+        "Le duel vient le plus souvent pour les parties du corps paires.",
+        "הַזּוּגִי בָּא לָרֹב לְאֵיבְרֵי הַגּוּף הַזּוּגִיִּים."
+       ],
+       [
+        "3",
+        "Le duel est marqué par ־ַיִם.",
+        "הַזּוּגִי מְסֻמָּן בְּ־ַיִם."
+       ],
+       [
+        "4",
+        "Le duel sert aussi pour le temps et la mesure.",
+        "הַזּוּגִי מְשַׁמֵּשׁ גַּם לִזְמַן וּלְמִדָּה."
+       ],
+       [
+        "5",
+        "Le duel ne distingue pas entre masculin et féminin dans la terminaison.",
+        "הַזּוּגִי אֵינוֹ מַבְחִין בֵּין זָכָר וּנְקֵבָה בַּסִּיֹּמֶת."
+       ],
+       [
+        "6",
+        "Le duel vient à la place du pluriel quand on parle de deux.",
+        "הַזּוּגִי בָּא בִּמְקוֹם הָרַבִּים כְּשֶׁמְּדֻבָּר בִּשְׁנַיִם."
+       ],
+       [
+        "7",
+        "Le verbe avec un sujet duel peut être au pluriel.",
+        "הַפֹּעַל עִם נוֹשֵׂא זוּגִי יָכוֹל לִהְיוֹת בָּרַבִּים."
+       ],
+       [
+        "8",
+        "Le duel est conservé seulement dans des mots précis.",
+        "הַזּוּגִי נִשְׁמַר בְּמִלִּים מְסֻיָּמוֹת בְּלְבַד."
+       ],
+       [
+        "9",
+        "Le duel appartient au système ancien de l'hébreu.",
+        "הַזּוּגִי שַׁיָּךְ לַמִּשְׁקָל הַקָּדוּם שֶׁל הָעִבְרִית."
+       ],
+       [
+        "10",
+        "L'apprenant doit connaître les mots duels fréquents.",
+        "הַלּוֹמֵד צָרִיךְ לְהַכִּיר אֶת־הַמִּלִּים הַזּוּגִיּוֹת הַנְּפוֹצוֹת."
+       ]
+      ]
+     ],
+     "type": "introduction"
+    },
+    {
+     "n": 2,
+     "titre": "Tableau complet des exemples, déclinaisons ou conjugaisons לוּחַ וּנְטִיָּה",
+     "titre_raw": "2) Tableau complet des exemples, déclinaisons ou conjugaisons לוּחַ וּנְטִיָּה",
+     "tables": [
+      [
+       [
+        "Traduction française",
+        "Analyse / Translittération",
+        "Texte hébreu"
+       ],
+       [
+        "œil",
+        "ʿayin, singulier",
+        "עַיִן"
+       ],
+       [
+        "deux yeux",
+        "ʿênayim, duel",
+        "עֵינַיִם"
+       ],
+       [
+        "oreille",
+        "ʾōzen, singulier",
+        "אֹזֶן"
+       ],
+       [
+        "deux oreilles",
+        "ʾoznayim, duel",
+        "אָזְנַיִם"
+       ],
+       [
+        "main",
+        "yād, singulier",
+        "יָד"
+       ],
+       [
+        "deux mains",
+        "yādayim, duel",
+        "יָדַיִם"
+       ],
+       [
+        "pied",
+        "regel, singulier",
+        "רֶגֶל"
+       ],
+       [
+        "deux pieds",
+        "raglayim, duel",
+        "רַגְלַיִם"
+       ],
+       [
+        "jour",
+        "yôm, singulier",
+        "יוֹם"
+       ],
+       [
+        "deux jours",
+        "yômāyim, duel",
+        "יוֹמַיִם"
+       ],
+       [
+        "année",
+        "šānāh, singulier féminin",
+        "שָׁנָה"
+       ],
+       [
+        "deux ans",
+        "šenātayim, duel",
+        "שְׁנָתַיִם"
+       ]
+      ]
+     ],
+     "type": "tableau"
+    },
+    {
+     "n": 3,
+     "titre": "Exercice sous forme de questions-réponses תַּרְגִּיל: שְׁאֵלוֹת וּתְשׁוּבוֹת",
+     "titre_raw": "3) Exercice sous forme de questions-réponses תַּרְגִּיל: שְׁאֵלוֹת וּתְשׁוּבוֹת",
+     "tables": [
+      [
+       [
+        "N°",
+        "Traduction française",
+        "Texte hébreu"
+       ],
+       [
+        "1",
+        "Question : Qu'est-ce que le duel ?",
+        "שְׁאֵלָה: מָה הוּא זוּגִי?"
+       ],
+       [
+        "•",
+        "Réponse : Le duel marque exactement deux.",
+        "תְּשׁוּבָה: זוּגִי מְסַמֵּן שְׁנַיִם בְּדִיּוּק."
+       ],
+       [
+        "2",
+        "Question : Comment marque-t-on le duel ?",
+        "שְׁאֵלָה: אֵיךְ מְסַמְּנִים זוּגִי?"
+       ],
+       [
+        "•",
+        "Réponse : On marque le duel par ־ַיִם.",
+        "תְּשׁוּבָה: מְסַמְּנִים זוּגִי בְּ־ַיִם."
+       ],
+       [
+        "3",
+        "Question : Quel est le duel de « œil » ?",
+        "שְׁאֵלָה: מָה הַזּוּגִי שֶׁל עַיִן?"
+       ],
+       [
+        "•",
+        "Réponse : Le duel de « œil » est « deux yeux ».",
+        "תְּשׁוּבָה: הַזּוּגִי שֶׁל עַיִן הוּא עֵינַיִם."
+       ],
+       [
+        "4",
+        "Question : Quel est le duel de « main » ?",
+        "שְׁאֵלָה: מָה הַזּוּגִי שֶׁל יָד?"
+       ],
+       [
+        "•",
+        "Réponse : Le duel de « main » est « deux mains ».",
+        "תְּשׁוּבָה: הַזּוּגִי שֶׁל יָד הוּא יָדַיִם."
+       ],
+       [
+        "5",
+        "Question : Quel est le duel de « jour » ?",
+        "שְׁאֵלָה: מָה הַזּוּגִי שֶׁל יוֹם?"
+       ],
+       [
+        "•",
+        "Réponse : Le duel de « jour » est « deux jours ».",
+        "תְּשׁוּבָה: הַזּוּגִי שֶׁל יוֹם הוּא יוֹמַיִם."
+       ]
+      ]
+     ],
+     "type": "exercice"
+    },
+    {
+     "n": 4,
+     "titre": "5 versets bibliques à retenir פְּסוּקִים לְשִׁנּוּן",
+     "titre_raw": "4) 5 versets bibliques à retenir פְּסוּקִים לְשִׁנּוּן",
+     "tables": [
+      [
+       [
+        "Référence",
+        "Traduction française",
+        "Verset hébreu"
+       ],
+       [
+        "Genèse 1,16",
+        "Dieu fit les deux grands luminaires.",
+        "וַיַּעַשׂ אֱלֹהִים אֶת־שְׁנֵי הַמְּאֹרֹת הַגְּדֹלִים."
+       ],
+       [
+        "Exode 34,29",
+        "Quand Moïse descendit du mont Sinaï, les deux tables du témoignage étaient dans la main de Moïse.",
+        "וַיְהִי בְּרֶדֶת מֹשֶׁה מֵהַר סִינַי וּשְׁנֵי לֻחֹת הָעֵדֻת בְּיַד־מֹשֶׁה."
+       ],
+       [
+        "Genèse 22,3",
+        "Il prit avec lui ses deux serviteurs.",
+        "וַיִּקַּח אֶת־שְׁנֵי נְעָרָיו אִתּוֹ."
+       ],
+       [
+        "Psaume 121,1",
+        "Je lève mes yeux vers les montagnes.",
+        "אֶשָּׂא עֵינַי אֶל־הֶהָרִים."
+       ],
+       [
+        "Genèse 32,11",
+        "Je suis trop petit pour toutes les bontés.",
+        "קָטֹנְתִּי מִכֹּל הַחֲסָדִים."
+       ]
+      ]
+     ],
+     "type": "versets"
+    }
+   ],
+   "title_fr_clean": "Le duel",
+   "he_title": "הַזּוּגִי"
+  },
+  {
+   "n": 5,
+   "title_raw": "שִׁעוּר 5 : L'état construit הַסְּמִיכוּת",
+   "title_fr": "L'état construit הַסְּמִיכוּת",
+   "sections": [
+    {
+     "n": 1,
+     "titre": "Introduction et description de la leçon מָבוֹא וְתֵאוּר",
+     "titre_raw": "1) Introduction et description de la leçon מָבוֹא וְתֵאוּר",
+     "tables": [
+      [
+       [
+        "N°",
+        "Traduction française",
+        "Texte hébreu"
+       ],
+       [
+        "1",
+        "L'état construit est la combinaison de deux noms.",
+        "הַסְּמִיכוּת הִיא צֵרוּף שֶׁל שְׁנֵי שֵׁמוֹת."
+       ],
+       [
+        "2",
+        "Le premier nom est appelé construit, et le second est appelé support.",
+        "הַשֵּׁם הָרִאשׁוֹן נִקְרָא נִסְמָךְ, וְהַשֵּׁנִי נִקְרָא סוֹמֵךְ."
+       ],
+       [
+        "3",
+        "Le construit marque la possession ou un lien.",
+        "הַנִּסְמָךְ מְסַמֵּן שַׁיָּכוּת אוֹ קֶשֶׁר."
+       ],
+       [
+        "4",
+        "Le construit ne reçoit pas le hé de détermination.",
+        "הַנִּסְמָךְ אֵינוֹ מְקַבֵּל הֵא הַיְדִיעָה."
+       ],
+       [
+        "5",
+        "Le support détermine le défini de tout le groupe.",
+        "הַסּוֹמֵךְ קוֹבֵעַ אֶת־הַיִּדּוּעַ שֶׁל כָּל־הַצֵּרוּף."
+       ],
+       [
+        "6",
+        "Le construit raccourcit ses voyelles.",
+        "הַנִּסְמָךְ מְקַצֵּר אֶת־תְּנוּעוֹתָיו."
+       ],
+       [
+        "7",
+        "Le construit change la terminaison du pluriel.",
+        "הַנִּסְמָךְ מְשַׁנֶּה אֶת־סִיֹּמֶת הָרַבִּים."
+       ],
+       [
+        "8",
+        "Dans l'état construit pluriel masculin, ־ִים devient ־ֵי.",
+        "בִּסְמִיכוּת רַבִּים זָכָר ־ִים נֶהְפָּךְ לְ־ֵי."
+       ],
+       [
+        "9",
+        "Dans l'état construit féminin, ־ָה devient ־ַת.",
+        "בִּסְמִיכוּת נְקֵבָה ־ָה נֶהְפֶּכֶת לְ־ַת."
+       ],
+       [
+        "10",
+        "L'état construit est l'un des fondements de la syntaxe hébraïque.",
+        "הַסְּמִיכוּת הִיא מִיסוֹדוֹת הַתַּחְבִּיר הָעִבְרִי."
+       ]
+      ]
+     ],
+     "type": "introduction"
+    },
+    {
+     "n": 2,
+     "titre": "Tableau complet des exemples, déclinaisons ou conjugaisons לוּחַ וּנְטִיָּה",
+     "titre_raw": "2) Tableau complet des exemples, déclinaisons ou conjugaisons לוּחַ וּנְטִיָּה",
+     "tables": [
+      [
+       [
+        "Traduction française",
+        "Analyse / Translittération",
+        "Texte hébreu"
+       ],
+       [
+        "maison de",
+        "bêt, construit de bayit",
+        "בֵּית"
+       ],
+       [
+        "maison du roi",
+        "bêt-hammelek, smikhut",
+        "בֵּית־הַמֶּלֶךְ"
+       ],
+       [
+        "fils de",
+        "ben, construit de bên",
+        "בֶּן"
+       ],
+       [
+        "fils du roi",
+        "ben-hammelek, smikhut",
+        "בֶּן־הַמֶּלֶךְ"
+       ],
+       [
+        "rois de",
+        "malkhê, pluriel construit",
+        "מַלְכֵי"
+       ],
+       [
+        "rois de la terre",
+        "malkhê-hāʾāreṣ, smikhut",
+        "מַלְכֵי־הָאָרֶץ"
+       ],
+       [
+        "loi de",
+        "tôrat, construit de tôrāh",
+        "תּוֹרַת"
+       ],
+       [
+        "loi de l'Éternel",
+        "tôrat YHWH, smikhut",
+        "תּוֹרַת יְהוָה"
+       ],
+       [
+        "parole de",
+        "devar, construit de dāvār",
+        "דְּבַר"
+       ],
+       [
+        "parole de l'Éternel",
+        "devar-YHWH, smikhut",
+        "דְּבַר־יְהוָה"
+       ],
+       [
+        "serviteurs de",
+        "ʿavdê, pluriel construit",
+        "עַבְדֵּי"
+       ],
+       [
+        "serviteurs de l'Éternel",
+        "ʿavdê YHWH, smikhut",
+        "עַבְדֵּי יְהוָה"
+       ]
+      ]
+     ],
+     "type": "tableau"
+    },
+    {
+     "n": 3,
+     "titre": "Exercice sous forme de questions-réponses תַּרְגִּיל: שְׁאֵלוֹת וּתְשׁוּבוֹת",
+     "titre_raw": "3) Exercice sous forme de questions-réponses תַּרְגִּיל: שְׁאֵלוֹת וּתְשׁוּבוֹת",
+     "tables": [
+      [
+       [
+        "N°",
+        "Traduction française",
+        "Texte hébreu"
+       ],
+       [
+        "1",
+        "Question : Qu'est-ce que l'état construit ?",
+        "שְׁאֵלָה: מָה הִיא סְמִיכוּת?"
+       ],
+       [
+        "•",
+        "Réponse : L'état construit est la combinaison de deux noms.",
+        "תְּשׁוּבָה: סְמִיכוּת הִיא צֵרוּף שֶׁל שְׁנֵי שֵׁמוֹת."
+       ],
+       [
+        "2",
+        "Question : Qu'est-ce que le construit ?",
+        "שְׁאֵלָה: מָה הוּא נִסְמָךְ?"
+       ],
+       [
+        "•",
+        "Réponse : Le construit est le premier nom du groupe.",
+        "תְּשׁוּבָה: נִסְמָךְ הוּא הַשֵּׁם הָרִאשׁוֹן בַּצֵּרוּף."
+       ],
+       [
+        "3",
+        "Question : Le construit reçoit-il le hé de détermination ?",
+        "שְׁאֵלָה: הַאִם נִסְמָךְ מְקַבֵּל הֵא הַיְדִיעָה?"
+       ],
+       [
+        "•",
+        "Réponse : Non, le construit ne reçoit pas le hé de détermination.",
+        "תְּשׁוּבָה: לֹא, נִסְמָךְ אֵינוֹ מְקַבֵּל הֵא הַיְדִיעָה."
+       ],
+       [
+        "4",
+        "Question : Qu'arrive-t-il à ־ִים dans l'état construit ?",
+        "שְׁאֵלָה: מָה קוֹרֶה לְ־ִים בִּסְמִיכוּת?"
+       ],
+       [
+        "•",
+        "Réponse : ־ִים devient ־ֵי dans l'état construit.",
+        "תְּשׁוּבָה: ־ִים נֶהְפָּךְ לְ־ֵי בִּסְמִיכוּת."
+       ],
+       [
+        "5",
+        "Question : Qu'arrive-t-il à ־ָה dans l'état construit ?",
+        "שְׁאֵלָה: מָה קוֹרֶה לְ־ָה בִּסְמִיכוּת?"
+       ],
+       [
+        "•",
+        "Réponse : ־ָה devient ־ַת dans l'état construit.",
+        "תְּשׁוּבָה: ־ָה נֶהְפֶּכֶת לְ־ַת בִּסְמִיכוּת."
+       ]
+      ]
+     ],
+     "type": "exercice"
+    },
+    {
+     "n": 4,
+     "titre": "5 versets bibliques à retenir פְּסוּקִים לְשִׁנּוּן",
+     "titre_raw": "4) 5 versets bibliques à retenir פְּסוּקִים לְשִׁנּוּן",
+     "tables": [
+      [
+       [
+        "Référence",
+        "Traduction française",
+        "Verset hébreu"
+       ],
+       [
+        "Genèse 1,1",
+        "Au commencement, Dieu créa le ciel et la terre.",
+        "בְּרֵאשִׁית בָּרָא אֱלֹהִים אֵת הַשָּׁמַיִם וְאֵת הָאָרֶץ."
+       ],
+       [
+        "Psaume 19,8",
+        "La loi de l'Éternel est parfaite, elle restaure l'âme.",
+        "תּוֹרַת יְהוָה תְּמִימָה מְשִׁיבַת נָפֶשׁ."
+       ],
+       [
+        "Psaume 1,2",
+        "Mais son plaisir est dans la loi de l'Éternel.",
+        "כִּי אִם בְּתוֹרַת יְהוָה חֶפְצוֹ."
+       ],
+       [
+        "Genèse 1,26",
+        "Faisons l'homme à notre image.",
+        "נַעֲשֶׂה אָדָם בְּצַלְמֵנוּ."
+       ],
+       [
+        "Deutéronome 6,4",
+        "Écoute, Israël : l'Éternel, notre Dieu.",
+        "שְׁמַע יִשְׂרָאֵל יְהוָה אֱלֹהֵינוּ."
+       ]
+      ]
+     ],
+     "type": "versets"
+    }
+   ],
+   "title_fr_clean": "L'état construit",
+   "he_title": "הַסְּמִיכוּת"
+  }
+ ]
+}

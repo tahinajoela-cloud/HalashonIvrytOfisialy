@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Halashon Ivryt Ofisialy</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="topbar-inner">
+    <div class="brand">
+      <div class="logo brand-logo">HLI</div>
+      <div>
+        <h1>Halashon Ivryt Ofisialy</h1>
+        <p>Mianatra hebreo an-jotra</p>
+      </div>
+    </div>
+
+    <div class="controls">
+      <input id="q" type="search" class="ctrl-input" placeholder="Karohy lesona na teny...">
+      <select id="catSel" class="ctrl-select" aria-label="Sokajy">
+        <option value="grammaire">Fitsipiteny</option>
+        <option value="conversations">Karajia</option>
+        <option value="enigmes">Sombin-tantara</option>
+      </select>
+      <select id="lvlSel" class="ctrl-select" aria-label="Ambaratonga">
+        <option value="a1">A1</option>
+        <option value="a2">A2</option>
+        <option value="b1">B1</option>
+        <option value="b2">B2</option>
+        <option value="c1">C1</option>
+        <option value="c2">C2</option>
+      </select>
+      <select id="modeSel" class="ctrl-select" title="Fidio ny fomba fampisehoana">
+        <option value="auto">🔄 Auto</option>
+        <option value="mobile">📱 Finday</option>
+        <option value="desktop">🖥️ Solosaina</option>
+      </select>
+      <button id="btnPickLesson" type="button" class="btn-pick">📖 Fidio ny lesona</button>
+      <a class="btn-tefy" href="tefy.html">⚙️ Tefy</a>
+    </div>
+  </div>
+
+  <!-- Instagram Stories Bar -->
+  <nav id="storiesBar" class="stories-bar" aria-label="Stories sokajy sy ambaratonga"></nav>
+</header>
+
+<div class="layout full-width">
+  <main id="main">
+    <div id="welcome" class="welcome card">
+      <div class="welcome-badge">✨ Fomba fianarana HLI Instagram</div>
+      <h2>👋 Miarahaba anao tonga soa</h2>
+      <p>Tsindrio ny <strong>Stories</strong> eo ambony na ny bokotra <strong>📖 Fidio ny lesona</strong> mba hanokafana lesona amin'ny endrika <strong>Carousel</strong> azo avadibadika.</p>
+      <div class="toggles">
+        <label><input type="checkbox" id="tg-he" checked> Hebreo</label>
+        <label><input type="checkbox" id="tg-pron" checked> Fanononana</label>
+        <label style="display:none"><input type="checkbox" id="tg-fr" checked> Frantsay</label>
+        <label><input type="checkbox" id="tg-mg" checked> Malagasy</label>
+      </div>
+      <div class="welcome-actions">
+<p>Ity tetik'asa fampianarana fiteny hebreo ity dia novolavolain' Andriamatoa RAKOTOZAFY Tahina Joela koa raisina an-tanan-droa ny fanohanana atolotrao<br>Finday: 0349725267 Mailaka: tahinajoela@gmail.com<br>Halashon Ivryt Ofisialy | 2026</p>
+        <button type="button" class="btn-pick" onclick="document.getElementById('btnPickLesson').click()">📖 Fidio ny lesona</button>
+      </div>
+    </div>
+
+    <div id="lessonView"></div>
+    <div id="searchView" class="search-results" hidden></div>
+  </main>
+</div>
+
+<div id="loadError" class="load-error" style="display:none"></div>
+
+<div id="lessonPopup" class="popup-backdrop" style="display:none">
+  <div class="popup-card">
+    <div class="popup-head">
+      <div>
+        <h2 id="popupTitle">Fidio ny lesona</h2>
+        <p id="popupSub"></p>
+      </div>
+      <button id="popupClose" type="button" class="popup-close" aria-label="Akatona">✕</button>
+    </div>
+    <div class="popup-search-wrap">
+      <input id="popupSearch" type="search" placeholder="Karohy ny lesona...">
+    </div>
+    <div id="popupList" class="popup-list"></div>
+  </div>
+</div>
+
+<script src="js/router.js"></script>
+<script src="js/quiz.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

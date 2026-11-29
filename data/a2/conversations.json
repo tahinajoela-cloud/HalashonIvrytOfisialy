@@ -1,0 +1,1281 @@
+{
+ "niveau": "A2",
+ "type": "conversations",
+ "topics": [
+  {
+   "n": 1,
+   "phon": "lishol lagil",
+   "he": "לִשְׁאוֹל לַגִּיל",
+   "mg": "Manontany taona",
+   "phrases": [
+    {
+     "phon": "ben kamah atah? (>lahy)",
+     "he": "בֶּן כַּמָּה אַתָּה?",
+     "mg": "Firy taona ianao?"
+    },
+    {
+     "phon": "bat kamah at? (>vavy)",
+     "he": "בַּת כַּמָּה אַתְּ?",
+     "mg": "Firy taona ianao?"
+    },
+    {
+     "phon": "ani ben esrim. (lahy)",
+     "he": "אֲנִי בֶּן עֶשְׂרִים.",
+     "mg": "Roapolo taona aho."
+    },
+    {
+     "phon": "ani bat shloshim. (vavy)",
+     "he": "אֲנִי בַּת שְׁלוֹשִׁים.",
+     "mg": "Telopolo taona aho."
+    },
+    {
+     "phon": "ben kamah hayeled?",
+     "he": "בֶּן כַּמָּה הַיֶּלֶד?",
+     "mg": "Firy taona ilay zaza?"
+    },
+    {
+     "phon": "hu ben chamesh. (<lahy)",
+     "he": "הוּא בֶּן חָמֵשׁ.",
+     "mg": "Dimy taona izy."
+    },
+    {
+     "phon": "hi bat eser. (<vavy)",
+     "he": "הִיא בַּת עֶשֶׂר.",
+     "mg": "Folo taona izy."
+    },
+    {
+     "phon": "matay yom hahuledet shelkha?",
+     "he": "מָתַי יוֹם הַהֻלֶּדֶת שֶׁלְּךָ?",
+     "mg": "Rahoviana ny fitsingerenan’ny andro nahaterahanao?"
+    },
+    {
+     "phon": "ani tsair.",
+     "he": "אֲנִי צָעִיר.",
+     "mg": "Tanora aho."
+    },
+    {
+     "phon": "hu mevugar.",
+     "he": "הוּא מְבֻגָּר.",
+     "mg": "Efa lehibe izy."
+    },
+    {
+     "phon": "kamah zman atah baarets?",
+     "he": "כַּמָּה זְמַן אַתָּה בָּאָרֶץ?",
+     "mg": "Hafiriana ianao no teto amin’ny firenena?"
+    },
+    {
+     "phon": "ani kvar zaqen.",
+     "he": "אֲנִי כְּבָר זָקֵן.",
+     "mg": "Efa antitra aho."
+    },
+    {
+     "phon": "ani adayin yeled.",
+     "he": "אֲנִי עֲדַיִן יֶלֶד.",
+     "mg": "Mbola zaza aho."
+    },
+    {
+     "phon": "hi bat shmoneh esreh. (<vavy)",
+     "he": "הִיא בַּת שְׁמוֹנֶה עֶשְׂרֵה",
+     "mg": "Valo ambin’ny folo taona izy."
+    },
+    {
+     "phon": "ben kamah hechaver? (<lahy)",
+     "he": "בֶּן כַּמָּה הֶחָבֵר?",
+     "mg": "Firy taona ilay namana?"
+    },
+    {
+     "phon": "hu begili.",
+     "he": "הוּא בְּגִילִי.",
+     "mg": "Mitovy taona amiko izy."
+    },
+    {
+     "phon": "ani ben esrim vechamesh. (lahy)",
+     "he": "אֲנִי בֶּן עֶשְׂרִים וְחָמֵשׁ.",
+     "mg": "Dimy amby roapolo taona aho."
+    },
+    {
+     "phon": "matay noladta? (>lahy)",
+     "he": "מָתַי נוֹלַדְתָּ?",
+     "mg": "Oviana ianao no teraka?"
+    },
+    {
+     "phon": "noladti bishnat alpayim.",
+     "he": "נוֹלַדְתִּי בִּשְׁנַת אַלְפַּיִם.",
+     "mg": "Teraka tamin’ny taona roa arivo aho."
+    },
+    {
+     "phon": "atah nireh tsair. (>lahy)",
+     "he": "אַתָּה נִרְאֶה צָעִיר.",
+     "mg": "Hita ho mbola tanora ianao."
+    }
+   ],
+   "vocabulaires": [
+    {
+     "phon": "gil",
+     "he": "גִּיל",
+     "mg": "Taona niainana"
+    },
+    {
+     "phon": "ben",
+     "he": "בֶּן",
+     "mg": "Lahy (ho an’ny taona)"
+    },
+    {
+     "phon": "bat",
+     "he": "בַּת",
+     "mg": "Vavy (ho an’ny taona)"
+    },
+    {
+     "phon": "kamah",
+     "he": "כַּמָּה",
+     "mg": "Firy"
+    },
+    {
+     "phon": "shanah",
+     "he": "שָׁנָה",
+     "mg": "Taona"
+    },
+    {
+     "phon": "shanim",
+     "he": "שָׁנִים",
+     "mg": "Taona (maro)"
+    },
+    {
+     "phon": "yom huledet",
+     "he": "יוֹם הֻלֶּדֶת",
+     "mg": "Fitsingerenan’ny andro nahaterahana"
+    },
+    {
+     "phon": "tsair",
+     "he": "צָעִיר",
+     "mg": "Tanora"
+    },
+    {
+     "phon": "zaqen",
+     "he": "זָקֵן",
+     "mg": "Antitra"
+    },
+    {
+     "phon": "mevugar",
+     "he": "מְבֻגָּר",
+     "mg": "Efa lehibe"
+    },
+    {
+     "phon": "yeled",
+     "he": "יֶלֶד",
+     "mg": "Zaza"
+    },
+    {
+     "phon": "esrim",
+     "he": "עֶשְׂרִים",
+     "mg": "Roapolo"
+    },
+    {
+     "phon": "shloshim",
+     "he": "שְׁלוֹשִׁים",
+     "mg": "Telopolo"
+    },
+    {
+     "phon": "chamesh",
+     "he": "חָמֵשׁ",
+     "mg": "Dimy"
+    },
+    {
+     "phon": "eser",
+     "he": "עֶשֶׂר",
+     "mg": "Folo"
+    },
+    {
+     "phon": "matay",
+     "he": "מָתַי",
+     "mg": "Oviana"
+    },
+    {
+     "phon": "zman",
+     "he": "זְמַן",
+     "mg": "Fotoana"
+    },
+    {
+     "phon": "kvar",
+     "he": "כְּבָר",
+     "mg": "Efa"
+    },
+    {
+     "phon": "adayin",
+     "he": "עֲדַיִן",
+     "mg": "Mbola"
+    },
+    {
+     "phon": "shanah",
+     "he": "שָׁנָה",
+     "mg": "Taona"
+    }
+   ],
+   "fr_phrases": [
+    "Quel âge as-tu? (m)",
+    "Quel âge as-tu? (f)",
+    "J’ai 20 ans (m)",
+    "J’ai 30 ans (f)",
+    "Quel âge a l’enfant?",
+    "Il a 5 ans.",
+    "Elle a 10 ans.",
+    "Quand est ton anniversaire?",
+    "Je suis jeune.",
+    "Il est âgé/adulte.",
+    "Depuis combien de temps es-tu au pays?",
+    "Je suis déjà vieux.",
+    "Je suis encore un enfant.",
+    "Elle a 18 ans.",
+    "Quel âge a l’ami?",
+    "Il a mon âge.",
+    "J’ai 25 ans.",
+    "Quand es-tu né?",
+    "Je suis né en l’an 2000.",
+    "Tu as l’air jeune."
+   ],
+   "fr_vocabulaires": [
+    "Âge",
+    "Fils de (pour l’âge m)",
+    "Fille de (pour l’âge f)",
+    "Combien",
+    "Année",
+    "Années",
+    "Anniversaire",
+    "Jeune",
+    "Vieux",
+    "Adulte/Âgé",
+    "Enfant",
+    "Vingt",
+    "Trente",
+    "Cinq",
+    "Dix",
+    "Quand",
+    "Temps",
+    "Déjà",
+    "Encore",
+    "An"
+   ],
+   "type": "conversation"
+  },
+  {
+   "n": 2,
+   "phon": "ledaber al hamishpachah",
+   "he": "לְדַבֵּר עַל הַמִּשְׁפָּחָה",
+   "mg": "Miresaka ny momba ny fianakaviana",
+   "phrases": [
+    {
+     "phon": "yesh lekha mishpachah gdolah?",
+     "he": "יֵשׁ לְךָ מִשְׁפָּחָה גְּדוֹלָה?",
+     "mg": "Manana fianakaviana lehibe ve ianao?"
+    },
+    {
+     "phon": "ani nasui veyesh li shloshah yeladim.",
+     "he": "אֲנִי נָשׂוּי וְיֵשׁ לִי שְׁלוֹשָׁה יְלָדִים.",
+     "mg": "Manambady aho ary manana zanaka telo."
+    },
+    {
+     "phon": "eykh qorim leima shelkha?",
+     "he": "אֵיךְ קוֹרְאִים לְאִמָּא שֶׁלְּךָ?",
+     "mg": "Iza no fiantsoana ny mamanao?"
+    },
+    {
+     "phon": "avi gar beyisrael.",
+     "he": "אָבִי גָּר בְּיִשְׂרָאֵל.",
+     "mg": "Monina any Isiraely ny raiko."
+    },
+    {
+     "phon": "yesh li ach veachot.",
+     "he": "יֵשׁ לִי אָח וְאָחוֹת.",
+     "mg": "Manana anadahy sy rahavavy aho."
+    },
+    {
+     "phon": "hahorim sheli tseirim.",
+     "he": "הַהוֹרִים שֶׁלִי צְעִירִים.",
+     "mg": "Mbola tanora ny ray aman-dreniko."
+    },
+    {
+     "phon": "sava sheli ben shmonim.",
+     "he": "סָבָא שֶׁלִי בֶּן שְׁמוֹנִים.",
+     "mg": "Valopolo taona ny dadabeko."
+    },
+    {
+     "phon": "haim atah gar im hamishpachah?",
+     "he": "הַאִם אַתָּה גָּר עִם הַמִּשְׁפָּחָה?",
+     "mg": "Miara-monina amin’ny fianakaviana ve ianao?"
+    },
+    {
+     "phon": "yesh li bat qtanah.",
+     "he": "יֵשׁ לִי בַּת קְטַנָּה.",
+     "mg": "Manana zanaka vavy kely aho."
+    },
+    {
+     "phon": "haach sheli oved kerofe.",
+     "he": "הָאָח שֶׁלִּי עוֹבֵד כְּרוֹפֵא.",
+     "mg": "Dokotera ny anadahiko."
+    },
+    {
+     "phon": "ishti morah.",
+     "he": "אִשְׁתִּי מוֹרָה.",
+     "mg": "Mpampianatra ny vehivavy vadiko."
+    },
+    {
+     "phon": "baali babayit.",
+     "he": "בַּעֲלִי בַּבַּית.",
+     "mg": "Any an-trano ny lehilahy vadiko."
+    },
+    {
+     "phon": "eyfoh hadod shelkha?",
+     "he": "אֵיפֹה הַדּוֹד שֶׁלְּךָ?",
+     "mg": "Aiza ny dadatoanao?"
+    },
+    {
+     "phon": "hadodah sheli ohevet levashel.",
+     "he": "הַדּוֹדָה שֶׁלִּי אוֹהֶבֶת לְבַשֵּׁל",
+     "mg": "Tia mahandro sakafo ny nenitoako."
+    },
+    {
+     "phon": "yesh li harbeh bney dodim.",
+     "he": "יֵשׁ לִי הַרְבֵּה בְּנֵי דּוֹדִים.",
+     "mg": "Manana zanak’olo-mpianadahy maro aho."
+    },
+    {
+     "phon": "ani haben habekhor.",
+     "he": "אֲנִי הַבֵּן הַבְּכוֹר.",
+     "mg": "Izaho no zanaka lahimatoa."
+    },
+    {
+     "phon": "hamishpachah sheli chashuvah li.",
+     "he": "הַמִּשְׁפָּחָה שֶׁלִּי חֲשׁוּבָה לִי.",
+     "mg": "Zava-dehibe amiko ny fianakaviako."
+    },
+    {
+     "phon": "yesh lekha ach taom?",
+     "he": "יֵשׁ לְךָ אָח תָּאוֹם?",
+     "mg": "Manana rahalahy kambana aminao ve ianao?"
+    },
+    {
+     "phon": "savta sheli nechmadah meod.",
+     "he": "סָבְתָּא שֶׁלִּי נֶחְמָדָה מְאוֹד.",
+     "mg": "Tena tsara fanahy ny bebeko."
+    },
+    {
+     "phon": "ani ohev et hamishpachah sheli.",
+     "he": "אֲנִי אוֹהֵב אֶת הַמִּשְׁפָּחָה שֶׁלִּי.",
+     "mg": "Tiako ny fianakaviako."
+    }
+   ],
+   "vocabulaires": [
+    {
+     "phon": "mishpachah",
+     "he": "מִשְׁפָּחָה",
+     "mg": "Fianakaviana"
+    },
+    {
+     "phon": "ima",
+     "he": "אִמָּא",
+     "mg": "Mama"
+    },
+    {
+     "phon": "aba",
+     "he": "אַבָּא",
+     "mg": "Dada"
+    },
+    {
+     "phon": "av",
+     "he": "אָב",
+     "mg": "Ray"
+    },
+    {
+     "phon": "em",
+     "he": "אֵם",
+     "mg": "Reny"
+    },
+    {
+     "phon": "ach",
+     "he": "אָח",
+     "mg": "Rahalahy/Anadahy"
+    },
+    {
+     "phon": "achot",
+     "he": "אָחוֹת",
+     "mg": "Rahavavy/Anabavy"
+    },
+    {
+     "phon": "ben",
+     "he": "בֵּן",
+     "mg": "Zanaka lahy"
+    },
+    {
+     "phon": "bat",
+     "he": "בַּת",
+     "mg": "Zanaka vavy"
+    },
+    {
+     "phon": "yeladim",
+     "he": "יְלָדִים",
+     "mg": "Ankizy"
+    },
+    {
+     "phon": "sava",
+     "he": "סָבָא",
+     "mg": "Dadabe"
+    },
+    {
+     "phon": "savta",
+     "he": "סָבְתָּא",
+     "mg": "Bebe"
+    },
+    {
+     "phon": "dod",
+     "he": "דּוֹד",
+     "mg": "Dadatoa"
+    },
+    {
+     "phon": "dodah",
+     "he": "דּוֹדָה",
+     "mg": "Nenitoa"
+    },
+    {
+     "phon": "ishah",
+     "he": "אִשָּׁה",
+     "mg": "Vehivavy/Vady"
+    },
+    {
+     "phon": "baal",
+     "he": "בַּעַל",
+     "mg": "Vady (lehilahy)"
+    },
+    {
+     "phon": "hahorim",
+     "he": "הַהוֹרִים",
+     "mg": "Ny Ray aman-dReny"
+    },
+    {
+     "phon": "nekhed",
+     "he": "נֶכֶד",
+     "mg": "Zafikely lahy"
+    },
+    {
+     "phon": "bekhor",
+     "he": "בְּכוֹר",
+     "mg": "Lahimatoa"
+    },
+    {
+     "phon": "taom",
+     "he": "תָּאוֹם",
+     "mg": "Kambana"
+    }
+   ],
+   "fr_phrases": [
+    "As-tu une grande famille?",
+    "Je suis marié et j’ai 3 enfants.",
+    "Comment s’appelle ta maman?",
+    "Mon père habite en Israël.",
+    "J’ai un frère et une sœur.",
+    "Mes parents sont jeunes.",
+    "Mon grand-père a 80 ans.",
+    "Habites-tu avec la famille?",
+    "J’ai une petite fille.",
+    "Mon frère travaille comme médecin.",
+    "Ma femme est enseignante.",
+    "Mon mari est à la maison.",
+    "Où est ton oncle?",
+    "Ma tante aime cuisiner.",
+    "J’ai beaucoup de cousins.",
+    "Je suis le fils aîné.",
+    "Ma famille est importante pour moi.",
+    "As-tu un frère jumeau?",
+    "Ma grand-mère est très gentille.",
+    "J’aime ma famille."
+   ],
+   "fr_vocabulaires": [
+    "Famille",
+    "Maman",
+    "Papa",
+    "Père",
+    "Mère",
+    "Frère",
+    "Sœur",
+    "Fils",
+    "Fille",
+    "Enfants",
+    "Grand-père",
+    "Grand-mère",
+    "Oncle",
+    "Tante",
+    "Femme/Épouse",
+    "Mari",
+    "Les parents",
+    "Petit-fils",
+    "Aîné",
+    "Jumeau"
+   ],
+   "type": "conversation"
+  },
+  {
+   "n": 3,
+   "phon": "lehatsig chaver",
+   "he": "לְהַצִּיג חָבֵר",
+   "mg": "Mampahafantatra ny momba ny namana",
+   "phrases": [
+    {
+     "phon": "hakiru, zeh hechaver sheli.",
+     "he": "הַכִּירוּ, זֶה הֶחָבֵר שֶׁלִּי.",
+     "mg": "Mifankahalalà, ity ny namako."
+    },
+    {
+     "phon": "qorim lo mikhael.",
+     "he": "קוֹרְאִים לוֹ מִיכָאֵל.",
+     "mg": "Mikhael no fiantsoana azy."
+    },
+    {
+     "phon": "zot hachaverah sheli, rachel.",
+     "he": "זֹאת הַחֲבֵרָה שֶׁלִּי, רָחֵל.",
+     "mg": "Ity no namako vavy, Rachel."
+    },
+    {
+     "phon": "hem chaverim tovim.",
+     "he": "הֵם חֲבֵרִים טוֹבִים.",
+     "mg": "Namana mahafinaritra izy ireo."
+    },
+    {
+     "phon": "anachnu lomdim beyachad.",
+     "he": "אֲנַחְנוּ לּוֹמְדִים בְּיַחַד.",
+     "mg": "Miara-mianatra izahay."
+    },
+    {
+     "phon": "hechaver sheli mitsarfat.",
+     "he": "הֶחָבֵר שֶׁלִּי מִצָּרְפַת.",
+     "mg": "Avy any Frantsa ny namako."
+    },
+    {
+     "phon": "hi chaverah mehaavodah.",
+     "he": "הִיא חֲבֵרָה מֵהָעֲבוֹדָה.",
+     "mg": "Namana any am-piasana izy."
+    },
+    {
+     "phon": "zeh chaver chadash.",
+     "he": "זֶה חָבֵר חָדָשׁ.",
+     "mg": "Namana vaovao ity."
+    },
+    {
+     "phon": "haim atah makir oto?",
+     "he": "הַאִם אַתָּה מַכִּיר אוֹתוֹ?",
+     "mg": "Mifankahalala aminy ve ianao?"
+    },
+    {
+     "phon": "naim meod, ani hechaver shel dani.",
+     "he": "נָעִים מְאוֹד, אֲנִי הֶחָבֵר שֶׁל דָּנִי.",
+     "mg": "Faly mahafantatra, naman’i Dani aho."
+    },
+    {
+     "phon": "hu adam nechmad.",
+     "he": "הוּא אָדָם נֶחְמָד.",
+     "mg": "Olona tsara fanahy izy."
+    },
+    {
+     "phon": "hi bachurah tovah.",
+     "he": "הִיא בַּחוּרָה טוֹבָה.",
+     "mg": "Tovovavy mahafinaritra izy."
+    },
+    {
+     "phon": "anachnu chaverim kvar shanim.",
+     "he": "אֲנַחְנוּ חֲבֵרִים כְּבָר שָׁנִים.",
+     "mg": "Efa aman-taonany no mpinamana izahay."
+    },
+    {
+     "phon": "hechaver sheli medaber harbeh.",
+     "he": "הֶחָבֵר שֶׁלִּי מְדַבֵּר הַרְבֵּה.",
+     "mg": "Be resaka ny namako."
+    },
+    {
+     "phon": "hi hachaverah hakhi tovah sheli.",
+     "he": "הִיא הַחֲבֵרָה הֲכִי טוֹבָה שֶׁלִּי.",
+     "mg": "Izy no namako vavy mahafinaritra ahy indrindra."
+    },
+    {
+     "phon": "atem makirim?",
+     "he": "אַתֶּם מַכִּירִים?",
+     "mg": "Mifankahalala ve ianareo?"
+    },
+    {
+     "phon": "pagashti oto bayam.",
+     "he": "פָּגַשְׁתִּי אוֹתוֹ בַּיָּם.",
+     "mg": "Tafahaona taminy tany an-dranomasina aho."
+    },
+    {
+     "phon": "hechaver sheli gar poh.",
+     "he": "הֶחָבֵר שֶׁלִּי גָּר פֹּה.",
+     "mg": "Monina ety ny namako."
+    },
+    {
+     "phon": "hu chaver lalimudim.",
+     "he": "הוּא חָבֵר לַלִּמּוּדִים.",
+     "mg": "Namana any am-pianarana izy."
+    },
+    {
+     "phon": "ani sameach lehatsig lakhem oto.",
+     "he": "אֲנִי שָׂמֵחַ לְהַצִּיג לָכֶם אוֹתוֹ.",
+     "mg": "Faly aho mampahafantatra ny momba azy aminareo."
+    }
+   ],
+   "vocabulaires": [
+    {
+     "phon": "chaver",
+     "he": "חָבֵר",
+     "mg": "Namana lahy"
+    },
+    {
+     "phon": "chaverah",
+     "he": "חֲבֵרָה",
+     "mg": "Namana vavy"
+    },
+    {
+     "phon": "chaverim",
+     "he": "חֲבֵרִים",
+     "mg": "Mpinamana/Namana maro"
+    },
+    {
+     "phon": "beyachad",
+     "he": "בְּיַחַד",
+     "mg": "Miaraka"
+    },
+    {
+     "phon": "lehatsig",
+     "he": "לְהַצִּיג",
+     "mg": "Mampahafantatra ny momba ny"
+    },
+    {
+     "phon": "hakiru",
+     "he": "הַכִּירוּ",
+     "mg": "Mifankahalalà"
+    },
+    {
+     "phon": "tov",
+     "he": "טוֹב",
+     "mg": "Mahafinaritra"
+    },
+    {
+     "phon": "hakhi tov",
+     "he": "הֲכִי טוֹב",
+     "mg": "Mahafinaritra indrindra"
+    },
+    {
+     "phon": "avodah",
+     "he": "עֲבוֹדָה",
+     "mg": "Asa"
+    },
+    {
+     "phon": "limudim",
+     "he": "לִמּוּדִים",
+     "mg": "Fianarana"
+    },
+    {
+     "phon": "adam",
+     "he": "אָדָם",
+     "mg": "Olona"
+    },
+    {
+     "phon": "bachur",
+     "he": "בַּחוּר",
+     "mg": "Tovolahy"
+    },
+    {
+     "phon": "bachurah",
+     "he": "בַּחוּרָה",
+     "mg": "Tovovavy"
+    },
+    {
+     "phon": "nechmad",
+     "he": "נֶחְמָד",
+     "mg": "Tsara fanahy"
+    },
+    {
+     "phon": "makir",
+     "he": "מַכִּיר",
+     "mg": "Mifankahalala"
+    },
+    {
+     "phon": "pagashti",
+     "he": "פָּגַשְׁתִּי",
+     "mg": "Tafahaona aho"
+    },
+    {
+     "phon": "kvar",
+     "he": "כְּבָר",
+     "mg": "Efa"
+    },
+    {
+     "phon": "shanim",
+     "he": "שָׁנִים",
+     "mg": "Taona maro"
+    },
+    {
+     "phon": "anachnu",
+     "he": "אֲנַחְנוּ",
+     "mg": "Isika/Izahay"
+    },
+    {
+     "phon": "chadash",
+     "he": "חָדָשׁ",
+     "mg": "Vaovao"
+    }
+   ],
+   "fr_phrases": [
+    "Rencontrez, c’est mon ami.",
+    "Il s’appelle Mikhael.",
+    "C’est mon amie, Rachel.",
+    "Ils sont de bons amis.",
+    "Nous étudions ensemble.",
+    "Mon ami est de France.",
+    "C’est une amie du travail.",
+    "C’est un nouvel ami.",
+    "Est-ce que tu le connais?",
+    "Enchanté, je suis l’ami de Dani.",
+    "C’est une personne gentille.",
+    "C’est une bonne fille/jeune femme.",
+    "Nous sommes amis depuis des années.",
+    "Mon ami parle beaucoup.",
+    "C’est ma meilleure amie.",
+    "Vous vous connaissez?",
+    "Je l’ai rencontré à la mer.",
+    "Mon ami habite ici.",
+    "C’est un ami d’études.",
+    "Je suis heureux de vous le présenter."
+   ],
+   "fr_vocabulaires": [
+    "Ami",
+    "Amie",
+    "Amis",
+    "Ensemble",
+    "Présenter",
+    "Faites connaissance",
+    "Bon",
+    "Le meilleur",
+    "Travail",
+    "Études",
+    "Homme/Personne",
+    "Jeune homme",
+    "Jeune femme",
+    "Gentil",
+    "Connaitre",
+    "J’ai rencontré",
+    "Déjà",
+    "Années",
+    "Nous",
+    "Nouveau"
+   ],
+   "type": "conversation"
+  },
+  {
+   "n": 4,
+   "phon": "lehagid mah hashaah",
+   "he": "לְהַגִּיד מָה הַשָּׁעָה",
+   "mg": "Milaza hoe amin’ny firy izay",
+   "phrases": [
+    {
+     "phon": "hashaah achat.",
+     "he": "הַשָּׁעָה אַחַת.",
+     "mg": "Amin’ny iray izao."
+    },
+    {
+     "phon": "hashaah shtayim.",
+     "he": "הַשָּׁעָה שְׁתַּיִם.",
+     "mg": "Amin’ny roa izao."
+    },
+    {
+     "phon": "hashaah shalosh vachetsi.",
+     "he": "הַשָּׁעָה שָׁלוֹשׁ וָחֵצִי.",
+     "mg": "Amin’ny telo sy sasany izao."
+    },
+    {
+     "phon": "hashaah arba vereva.",
+     "he": "הַשָּׁעָה אַרְבַּע וְרֶבַע.",
+     "mg": "Amin’ny efatra sy fahefany izao."
+    },
+    {
+     "phon": "hashaah chamesh pachot reva.",
+     "he": "הַשָּׁעָה חָמֵשׁ פָּחוֹת רֶבַע.",
+     "mg": "Amin’ny dimy latsaka fahefany izao."
+    },
+    {
+     "phon": "akhshav tsohorayim.",
+     "he": "עַכְשָׁיו צָהֳרַיִם.",
+     "mg": "Mitataovovonana izao ny andro."
+    },
+    {
+     "phon": "akhshav chatsot.",
+     "he": "עַכְשָׁיו חֲצוֹת.",
+     "mg": "Misasakalina izao."
+    },
+    {
+     "phon": "hashaah shesh baboqer.",
+     "he": "הַשָּׁעָה שֵׁשׁ בַּבּוֹקֶר.",
+     "mg": "Amin’ny enina maraina izao."
+    },
+    {
+     "phon": "hashaah sheva baerev.",
+     "he": "הַשָּׁעָה שֶׁבַע בָּעֶרֶב.",
+     "mg": "Amin’ny fito hariva izao."
+    },
+    {
+     "phon": "hashaah shmoneh vaasarah regaim.",
+     "he": "הַשָּׁעָה שְׁמוֹנֶה וַעֲשָׂרָה רְגָעִים.",
+     "mg": "Amin’ny valo sy folo miniotra izao."
+    },
+    {
+     "phon": "hashaah tesha pachot chamishah regaim.",
+     "he": "הַשָּׁעָה תֵּשַׁע פָּחוֹת חֲמִשָּׁה רְגָעִים.",
+     "mg": "Amin’ny sivy latsaka dimy miniotra izao."
+    },
+    {
+     "phon": "hashaah eser bediuq.",
+     "he": "הַשָּׁעָה עֶשֶׂר בְּדִיּוּק.",
+     "mg": "Amin’ny folo maraina katroka izao."
+    },
+    {
+     "phon": "hashaah achat esreh.",
+     "he": "הַשָּׁעָה אַחַת עֶשְׂרֵה.",
+     "mg": "Amin’ny iraika ambin’ny folo izao."
+    },
+    {
+     "phon": "hashaah shteym esreh.",
+     "he": "הַשָּׁעָה שְׁתֵּים עֶשְׂרֵה.",
+     "mg": "Amin’ny roa ambin’ny folo izao."
+    },
+    {
+     "phon": "hashaah meucheret.",
+     "he": "הַשָּׁעָה מְאוּחֶרֶת.",
+     "mg": "Tratra aoriana ny ora."
+    },
+    {
+     "phon": "akhshav muqdam.",
+     "he": "עַכְשָׁיו מוּקְדָּם.",
+     "mg": "Mbola lasa aloha izao."
+    },
+    {
+     "phon": "hazman over maher.",
+     "he": "הַזְּמַן עוֹבֵר מַהֵר.",
+     "mg": "Mihelina faingana ny fotoana."
+    },
+    {
+     "phon": "yesh od zman.",
+     "he": "יֵשׁ עוֹד זְמַן.",
+     "mg": "Mbola misy fotoana."
+    },
+    {
+     "phon": "ani meacher.",
+     "he": "אֲנִי מְאַחֵר.",
+     "mg": "Tara aho."
+    },
+    {
+     "phon": "hashaon sheli lo oved.",
+     "he": "הַשָּׁעוֹן שֶׁלִּי לֹא עוֹבֵד.",
+     "mg": "Tsy mandeha ny famantaranorako."
+    }
+   ],
+   "vocabulaires": [
+    {
+     "phon": "shaah",
+     "he": "שָׁעָה",
+     "mg": "Ora"
+    },
+    {
+     "phon": "daqah",
+     "he": "דַּקָּה",
+     "mg": "Miniotra"
+    },
+    {
+     "phon": "rega",
+     "he": "רֶגַע",
+     "mg": "Fotoana fohy/Miniotra"
+    },
+    {
+     "phon": "shaon",
+     "he": "שָׁעוֹן",
+     "mg": "Famantaranora"
+    },
+    {
+     "phon": "chetsi",
+     "he": "חֵצִי",
+     "mg": "Sasany"
+    },
+    {
+     "phon": "reva",
+     "he": "רֶבַע",
+     "mg": "Fahefany"
+    },
+    {
+     "phon": "pachot",
+     "he": "פָּחוֹת",
+     "mg": "Latsaka"
+    },
+    {
+     "phon": "ve...",
+     "he": "וָ...",
+     "mg": "Sy..."
+    },
+    {
+     "phon": "bediuq",
+     "he": "בְּדִיּוּק",
+     "mg": "Marina/Mihitsy/Katroka"
+    },
+    {
+     "phon": "boqer",
+     "he": "בּוֹקֶר",
+     "mg": "Maraina"
+    },
+    {
+     "phon": "erev",
+     "he": "עֶרֶב",
+     "mg": "Hariva"
+    },
+    {
+     "phon": "tsohorayim",
+     "he": "צָהֳרַיִם",
+     "mg": "Mitataovovonana"
+    },
+    {
+     "phon": "chatsot",
+     "he": "חֲצוֹת",
+     "mg": "Sasakalina"
+    },
+    {
+     "phon": "zman",
+     "he": "זְמַן",
+     "mg": "Fotoana"
+    },
+    {
+     "phon": "meuchar",
+     "he": "מְאוּחָר",
+     "mg": "Tara"
+    },
+    {
+     "phon": "muqdam",
+     "he": "מוּקְדָּם",
+     "mg": "Aloha"
+    },
+    {
+     "phon": "maher",
+     "he": "מַהֵר",
+     "mg": "Haingana/Faingana"
+    },
+    {
+     "phon": "leacher",
+     "he": "לְאַחֵר",
+     "mg": "Tara"
+    },
+    {
+     "phon": "akhshav",
+     "he": "עַכְשָׁיו",
+     "mg": "Ankehitriny/Izao"
+    },
+    {
+     "phon": "shniyah",
+     "he": "שְׁנִיָּה",
+     "mg": "Segondra"
+    }
+   ],
+   "fr_phrases": [
+    "Il est une heure.",
+    "Il est deux heures.",
+    "Il est trois heures et demie.",
+    "Il est quatre heures et quart.",
+    "Il est cinq heures moins le quart.",
+    "C’est midi.",
+    "C’est minuit.",
+    "Il est six heures du matin.",
+    "Il est sept heures du soir.",
+    "Il est huit heures dix.",
+    "Il est neuf heures moins cinq.",
+    "Il est dix heures pile.",
+    "Il est onze heures.",
+    "Il est douze heures.",
+    "Il est tard.",
+    "Maintenant il est tôt.",
+    "Le temps passe vite.",
+    "Il y a encore du temps.",
+    "Je suis en retard.",
+    "Ma montre ne marche pas."
+   ],
+   "fr_vocabulaires": [
+    "Heure",
+    "Minute",
+    "Moment/Minute",
+    "Montre/Horloge",
+    "Demi",
+    "Quart",
+    "Moins",
+    "Et...",
+    "Exactement/Pile",
+    "Matin",
+    "Soir",
+    "Midi",
+    "Minuit",
+    "Temps",
+    "Tard",
+    "Tôt",
+    "Vite",
+    "Retarder/Être en retard",
+    "Maintenant",
+    "Seconde"
+   ],
+   "type": "conversation"
+  },
+  {
+   "n": 5,
+   "phon": "lishol mah hashaah",
+   "he": "לִשְׁאוֹל מָה הַשָּׁעָה",
+   "mg": "Manontany hoe amin’ny firy izay",
+   "phrases": [
+    {
+     "phon": "mah hashaah?",
+     "he": "מַה הַשָּׁעָה?",
+     "mg": "Amin’ny firy kay izay?"
+    },
+    {
+     "phon": "yesh lekha shaah?",
+     "he": "יֵשׁ לְךָ שָׁעָה?",
+     "mg": "Misy ora ve any aminao?"
+    },
+    {
+     "phon": "slichah, mah hashaah akhshav?",
+     "he": "סְלִיחָה, מַה הַשָּׁעָה עַכְשָׁיו?",
+     "mg": "Azafady, amin’ny firy kay izao?"
+    },
+    {
+     "phon": "atah yodea mah hashaah?",
+     "he": "אַתָּה יוֹדֵעַ מַה הַשָּׁעָה?",
+     "mg": "Fantatrao ve hoe amin’ny firy kay izay?"
+    },
+    {
+     "phon": "beeyzo shaah hapgishah?",
+     "he": "בְּאֵיזוֹ שָׁעָה הַפְּגִישָׁה?",
+     "mg": "Amin’ny firy ilay fotoana hihaonana?"
+    },
+    {
+     "phon": "matay haotobus magia?",
+     "he": "מָתַי הָאוֹטוֹבּוּס מַגִּיעַ?",
+     "mg": "Amin’ny firy no tonga ny fiara fitateram-bahoaka?"
+    },
+    {
+     "phon": "beeyzo shaah atah qam?",
+     "he": "בְּאֵיזוֹ שָׁעָה אַתָּה קָם?",
+     "mg": "Amin’ny firy ianao no mifoha?"
+    },
+    {
+     "phon": "mah hashaah befariz?",
+     "he": "מַה הַשָּׁעָה בְּפָרִיז?",
+     "mg": "Amin’ny firy izao any Paris?"
+    },
+    {
+     "phon": "matay haseret matchil?",
+     "he": "מָתַי הַסֶּרֶט מַתְחִיל?",
+     "mg": "Amin’ny firy no manomboka ny horonantsary?"
+    },
+    {
+     "phon": "beeyzo shaah hachanut nisgeret?",
+     "he": "בְּאֵיזוֹ שָׁעָה הַחֲנוּת נִסְגֶּרֶת?",
+     "mg": "Amin’ny firy no mihidy ny fivarotana?"
+    },
+    {
+     "phon": "yesh lanu zman?",
+     "he": "יֵשׁ לָנוּ זְמַן?",
+     "mg": "Manana fotoana ve isika?"
+    },
+    {
+     "phon": "kamah zman zeh loqeach?",
+     "he": "כַּמָּה זְמַן זֶה לוֹקֵחַ?",
+     "mg": "Maharitra hafiriana izany?"
+    },
+    {
+     "phon": "matay hashiur nigmar?",
+     "he": "מָתַי הַשִּׁעוּר נִגְמָר?",
+     "mg": "Amin’ny firy no mifarana ny lesona?"
+    },
+    {
+     "phon": "beeyzo shaah haokhel mukhan?",
+     "he": "בְּאֵיזוֹ שָׁעָה הָאוֹכֶל מוּכָן?",
+     "mg": "Amin’ny firy no voaomana ny sakafo?"
+    },
+    {
+     "phon": "matay atah chozer labayit?",
+     "he": "מָתַי אַתָּה חוֹזֵר לַבַּית?",
+     "mg": "Rahoviana ianao no mody?"
+    },
+    {
+     "phon": "mah hashaah bashaon shelkha?",
+     "he": "מַה הַשָּׁעָה בַּשָּׁעוֹן שֶׁלְּךָ?",
+     "mg": "Amin’ny firy ny famantaranoranao?"
+    },
+    {
+     "phon": "efshar ladaat et hashaah?",
+     "he": "אֶפְשָׁר לָדַעַת אֶת הַשָּׁעָה?",
+     "mg": "Afaka mba mahafantatra ny ora ve?"
+    },
+    {
+     "phon": "matay nifgashim?",
+     "he": "מָתַי נִפְגָּשִׁים?",
+     "mg": "Rahoviana no hihaonana?"
+    },
+    {
+     "phon": "beeyzo shaah harakevet yotset?",
+     "he": "בְּאֵיזוֹ שָׁעָה הָרַכֶּבֶת יוֹצֵאת?",
+     "mg": "Amin’ny firy no miainga ny fiaradalamby?"
+    },
+    {
+     "phon": "haim kvar meuchar?",
+     "he": "הַאִם כְּבָר מְאוּחָר?",
+     "mg": "Efa tara ve izao?"
+    }
+   ],
+   "vocabulaires": [
+    {
+     "phon": "mah",
+     "he": "מַה",
+     "mg": "Inona"
+    },
+    {
+     "phon": "shaah",
+     "he": "שָׁעָה",
+     "mg": "Ora"
+    },
+    {
+     "phon": "matay",
+     "he": "מָתַי",
+     "mg": "Rahoviana"
+    },
+    {
+     "phon": "beeyzo",
+     "he": "בְּאֵיזוֹ",
+     "mg": "Amin’ny firy/Amin’ny inona"
+    },
+    {
+     "phon": "pgishah/pegishah",
+     "he": "פְּגִישָׁה",
+     "mg": "Fotoana/Fihaonana"
+    },
+    {
+     "phon": "matchil",
+     "he": "מַתְחִיל",
+     "mg": "Manomboka"
+    },
+    {
+     "phon": "nigmar",
+     "he": "נִגְמָר",
+     "mg": "Mifarana"
+    },
+    {
+     "phon": "chanut",
+     "he": "חֲנוּת",
+     "mg": "Fivarotana/Toeram-pivarotana"
+    },
+    {
+     "phon": "rakevet",
+     "he": "רַכֶּבֶת",
+     "mg": "Fiaradalamby"
+    },
+    {
+     "phon": "otobus",
+     "he": "אוֹטוֹבּוּס",
+     "mg": "Fiara fitateram-bahoaka"
+    },
+    {
+     "phon": "shiur",
+     "he": "שִׁעוּר",
+     "mg": "Lesona/Fampianarana"
+    },
+    {
+     "phon": "qam",
+     "he": "קָם",
+     "mg": "Mifoha/Mitsangana"
+    },
+    {
+     "phon": "chozer",
+     "he": "חוֹזֵר",
+     "mg": "Miverina/Mody"
+    },
+    {
+     "phon": "mukhan",
+     "he": "מוּכָן",
+     "mg": "Vita/Vonona"
+    },
+    {
+     "phon": "yodea",
+     "he": "יוֹדֵעַ",
+     "mg": "Mahalala"
+    },
+    {
+     "phon": "ladaat",
+     "he": "לָדַעַת",
+     "mg": "Mahalala"
+    },
+    {
+     "phon": "loqeach",
+     "he": "לוֹקֵחַ",
+     "mg": "Maharitra/Maka (fotoana)"
+    },
+    {
+     "phon": "zman",
+     "he": "זְמַן",
+     "mg": "Fotoana"
+    },
+    {
+     "phon": "slichah",
+     "he": "סְלִיחָה",
+     "mg": "Azafady"
+    },
+    {
+     "phon": "akhshav",
+     "he": "עַכְשָׁיו",
+     "mg": "Ankehitriny"
+    }
+   ],
+   "fr_phrases": [
+    "Quelle heure est-il?",
+    "As-tu l’heure?",
+    "Pardon, quelle heure est-il maintenant?",
+    "Sais-tu quelle heure il est?",
+    "À quelle heure est le rendez-vous?",
+    "Quand arrive le bus?",
+    "À quelle heure te lèves-tu?",
+    "Quelle heure est-il à Paris?",
+    "Quand commence le film?",
+    "À quelle heure ferme le magasin?",
+    "Avons-nous du temps?",
+    "Combien de temps ça prend?",
+    "Quand finit le cours?",
+    "À quelle heure mangera-t-on (nourriture prête)?",
+    "Quand rentres-tu à la maison?",
+    "Quelle heure est-il à ta montre?",
+    "Peut-on connaître l’heure?",
+    "Quand se rencontre-t-on?",
+    "À quelle heure part le train?",
+    "Est-il déjà tard?"
+   ],
+   "fr_vocabulaires": [
+    "Quelle/Quoi",
+    "Heure",
+    "Quand",
+    "À quelle",
+    "Rendez-vous/Réunion",
+    "Commence",
+    "Fini/Se termine",
+    "Magasin",
+    "Train",
+    "Bus",
+    "Cours/Leçon",
+    "Se lève",
+    "Revient/Rentre",
+    "Prêt",
+    "Sait/Savoir",
+    "Savoir (infinitif)",
+    "Prend (temps)",
+    "Temps",
+    "Pardon",
+    "Maintenant"
+   ],
+   "type": "conversation"
+  }
+ ]
+}

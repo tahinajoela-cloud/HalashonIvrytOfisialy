@@ -1,0 +1,1281 @@
+{
+ "niveau": "A1",
+ "type": "conversations",
+ "topics": [
+  {
+   "n": 1,
+   "phon": "lehagid shalom lemishehu",
+   "he": "לְהַגִּיד שָׁלוֹם לְמִישֶׁהוּ",
+   "mg": "Miarahaba olona",
+   "phrases": [
+    {
+     "phon": "shalom.",
+     "he": "שָׁלוֹם.",
+     "mg": "Fiadanana."
+    },
+    {
+     "phon": "boqer tov.",
+     "he": "בּוֹקֶר טוֹב.",
+     "mg": "Tsara maraina."
+    },
+    {
+     "phon": "erev tov.",
+     "he": "עֶרֶב טוֹב.",
+     "mg": "Tsara hariva."
+    },
+    {
+     "phon": "laylah tov.",
+     "he": "לַיְלָה טוֹב.",
+     "mg": "Soavà ny alina."
+    },
+    {
+     "phon": "mah shlomkha? (>lahy)",
+     "he": "מַה שְׁלוֹמְךָ?",
+     "mg": "Manao ahoana ny fahasalamanao?"
+    },
+    {
+     "phon": "mah shlomekh? (>vavy)",
+     "he": "מַה שְׁלוֹמֵךְ?",
+     "mg": "Manao ahoana ny fahasalamanao?"
+    },
+    {
+     "phon": "meh chadash?",
+     "he": "מֶה חָדָשׁ?",
+     "mg": "Inona no vaovao?"
+    },
+    {
+     "phon": "hakol beseder.",
+     "he": "הַכֹּל בְּסֵדֶר.",
+     "mg": "Milamina ny zavatra rehetra."
+    },
+    {
+     "phon": "naim meod.",
+     "he": "נָעִים מְאוֹד.",
+     "mg": "Faly mahafantatra."
+    },
+    {
+     "phon": "shalom ulehitraot.",
+     "he": "שָׁלוֹם וּלְהִתְרָאוֹת.",
+     "mg": "Veloma mandrapihaona"
+    },
+    {
+     "phon": "eykh holekh?",
+     "he": "אֵיךְ הוֹלֵךְ?",
+     "mg": "Ahoana ny fandehany?"
+    },
+    {
+     "phon": "barukh hashem.",
+     "he": "בָּרוּךְ הַשֵּׁם.",
+     "mg": "Isaorana i Hashem."
+    },
+    {
+     "phon": "mah nishma?",
+     "he": "מַה נִּשְׁמָע?",
+     "mg": "Inona no maresaka?"
+    },
+    {
+     "phon": "shalom chaver.",
+     "he": "שָׁלוֹם חָבֵר.",
+     "mg": "Finaritra namana."
+    },
+    {
+     "phon": "yom tov.",
+     "he": "יוֹם טוֹב.",
+     "mg": "Soavà ny tontolo andro."
+    },
+    {
+     "phon": "nitraeh beqarov.",
+     "he": "נִתְרָאֶה בְּקָרוֹב.",
+     "mg": "Mandrapihaona vetivety."
+    },
+    {
+     "phon": "nitraeh machar.",
+     "he": "נִתְרָאֶה מָחָר.",
+     "mg": "Rahampitso indray mihaona."
+    },
+    {
+     "phon": "slichah.",
+     "he": "סְלִיחָה.",
+     "mg": "Miala tsiny azafady"
+    },
+    {
+     "phon": "todah rabah.",
+     "he": "תּוֹדָה רַבָּה.",
+     "mg": "Misaotra betsaka"
+    },
+    {
+     "phon": "bevaqashah.",
+     "he": "בְּבַקָּשָׁה.",
+     "mg": "Miangavy azafady/Ianao no hisaorana"
+    }
+   ],
+   "vocabulaires": [
+    {
+     "phon": "shalom",
+     "he": "שָׁלוֹם",
+     "mg": "Fiadanana/Arahaba"
+    },
+    {
+     "phon": "boqer",
+     "he": "בּוֹקֶר",
+     "mg": "Maraina"
+    },
+    {
+     "phon": "erev",
+     "he": "עֶרֶב",
+     "mg": "Hariva"
+    },
+    {
+     "phon": "laylah",
+     "he": "לַיְלָה",
+     "mg": "Alina"
+    },
+    {
+     "phon": "tov",
+     "he": "טוֹב",
+     "mg": "Tsara/Soa"
+    },
+    {
+     "phon": "mah",
+     "he": "מַה",
+     "mg": "Inona/Manao ahoana"
+    },
+    {
+     "phon": "shalom",
+     "he": "שָׁלוֹם",
+     "mg": "Fahasalamana/Finaritra"
+    },
+    {
+     "phon": "hakol",
+     "he": "הַכֹּל",
+     "mg": "Daholo/Zavatra rehetra"
+    },
+    {
+     "phon": "beseder",
+     "he": "בְּסֵדֶר",
+     "mg": "Milamina/Okay"
+    },
+    {
+     "phon": "naim",
+     "he": "נָעִים",
+     "mg": "Mahafinaritra/Finaritra"
+    },
+    {
+     "phon": "meod",
+     "he": "מְאוֹד",
+     "mg": "Tena/Indrindra"
+    },
+    {
+     "phon": "lehitraot",
+     "he": "לְהִתְרָאוֹת",
+     "mg": "Mandrapihaona"
+    },
+    {
+     "phon": "chaver",
+     "he": "חָבֵר",
+     "mg": "Namana"
+    },
+    {
+     "phon": "yom",
+     "he": "יוֹם",
+     "mg": "Andro/Tontolo andro"
+    },
+    {
+     "phon": "machar",
+     "he": "מָחָר",
+     "mg": "Rahampitso"
+    },
+    {
+     "phon": "qarov",
+     "he": "קָרוֹב",
+     "mg": "Akaiky/Antomotra"
+    },
+    {
+     "phon": "slichah",
+     "he": "סְלִיחָה",
+     "mg": "Miala tsiny azafady/Famelana"
+    },
+    {
+     "phon": "todah",
+     "he": "תּוֹדָה",
+     "mg": "Misaotra"
+    },
+    {
+     "phon": "rabah",
+     "he": "רַבָּה",
+     "mg": "Betsaka/Maro"
+    },
+    {
+     "phon": "akhshav",
+     "he": "עַכְשָׁיו",
+     "mg": "Ankehitriny/Izao"
+    }
+   ],
+   "fr_phrases": [
+    "Bonjour.",
+    "Bon matin.",
+    "Bonsoir.",
+    "Bonne nuit.",
+    "Comment vas-tu? (m)",
+    "Comment vas-tu? (f)",
+    "Quoi de neuf?",
+    "Tout va bien.",
+    "Enchanté.",
+    "Bonjour et au revoir.",
+    "Comment ça va?",
+    "Hashem soit loué (ça va).",
+    "Quoi de neuf?",
+    "Salut ami.",
+    "Bonne journée.",
+    "À bientôt.",
+    "À demain.",
+    "Pardon/Excusez-moi.",
+    "Merci beaucoup.",
+    "S’il vous plaît/De rien."
+   ],
+   "fr_vocabulaires": [
+    "Paix/Bonjour",
+    "Matin",
+    "Soir",
+    "Nuit",
+    "Bon",
+    "Quoi",
+    "État/Paix",
+    "Tout",
+    "En ordre/OK",
+    "Agréable",
+    "Très",
+    "Au revoir",
+    "Ami",
+    "Jour",
+    "Demain",
+    "Proche",
+    "Pardon",
+    "Merci",
+    "Beaucoup (f)",
+    "Maintenant"
+   ],
+   "type": "conversation"
+  },
+  {
+   "n": 2,
+   "phon": "lehatsig et atsmi",
+   "he": "לְהַצִּיג אֶת עַצְמִי",
+   "mg": "Mampahafantatra ny momba ny tena",
+   "phrases": [
+    {
+     "phon": "ani yosef.",
+     "he": "אֲנִי יוֹסֵף.",
+     "mg": "Izaho no Yosef."
+    },
+    {
+     "phon": "shmi daniel.",
+     "he": "שְׁמִי דָּנִיאֵל.",
+     "mg": "Daniel no anarako."
+    },
+    {
+     "phon": "ani student.",
+     "he": "אֲנִי סְטוּדֶנְט.",
+     "mg": "Mpianatra aho."
+    },
+    {
+     "phon": "ani morah.",
+     "he": "אֲנִי מוֹרָה.",
+     "mg": "Mpampianatra aho."
+    },
+    {
+     "phon": "ani gar betel aviv.",
+     "he": "אֲנִי גָּר בְּתֵל אָבִיב.",
+     "mg": "Monina any Tel Aviv aho."
+    },
+    {
+     "phon": "ani nasui. (lahy)",
+     "he": "אֲנִי נָשׂוּי.",
+     "mg": "Manambady aho."
+    },
+    {
+     "phon": "ani nesuah. (vavy)",
+     "he": "אֲנִי נְשׂוּאָה.",
+     "mg": "Manambady aho."
+    },
+    {
+     "phon": "ani ravaq.",
+     "he": "אֲנִי רַוָּק.",
+     "mg": "Mpitovo aho."
+    },
+    {
+     "phon": "ani oved kan.",
+     "he": "אֲנִי עוֹבֵד כָּאן.",
+     "mg": "Miasa aty aho."
+    },
+    {
+     "phon": "ani ohev lilmod.",
+     "he": "אֲנִי אוֹהֵב לִלְמוֹד.",
+     "mg": "Tia mianatra aho."
+    },
+    {
+     "phon": "ani medaber ivrit.",
+     "he": "אֲנִי מְדַבֵּר עִבְרִית.",
+     "mg": "Miteny hebreo aho."
+    },
+    {
+     "phon": "ani lo medaber tsarfatit.",
+     "he": "אֲנִי לֹא מְדַבֵּר צָרְפָתִית.",
+     "mg": "Tsy miteny frantsay aho."
+    },
+    {
+     "phon": "naim lehakir.",
+     "he": "נָעִים לְהַכִּיר.",
+     "mg": "Finaritra ny mifankahalala."
+    },
+    {
+     "phon": "zeh ani.",
+     "he": "זֶה אֲנִי.",
+     "mg": "Izaho ity."
+    },
+    {
+     "phon": "ani yehudi.",
+     "he": "אֲנִי יְהוּדִי.",
+     "mg": "Jiosy aho."
+    },
+    {
+     "phon": "ani malagashi.",
+     "he": "אֲנִי מָלָגָשִׁי.",
+     "mg": "Malagasy aho."
+    },
+    {
+     "phon": "ani poh levad.",
+     "he": "אֲנִי פֹּה לְבַד.",
+     "mg": "Irery aho eto."
+    },
+    {
+     "phon": "ani sameach.",
+     "he": "אֲנִי שָׂמֵחַ.",
+     "mg": "Faly aho."
+    },
+    {
+     "phon": "ani ayef.",
+     "he": "אֲנִי עָיֵף.",
+     "mg": "Vizana aho."
+    },
+    {
+     "phon": "ani rotseh lilmod.",
+     "he": "אֲנִי רוֹצֶה לִלְמוֹד.",
+     "mg": "Maniry ny hianatra aho."
+    }
+   ],
+   "vocabulaires": [
+    {
+     "phon": "ani",
+     "he": "אֲנִי",
+     "mg": "Izaho"
+    },
+    {
+     "phon": "shem",
+     "he": "שֵׁם",
+     "mg": "Anarana"
+    },
+    {
+     "phon": "shmi",
+     "he": "שְׁמִי",
+     "mg": "... no anarako"
+    },
+    {
+     "phon": "gar",
+     "he": "גָּר",
+     "mg": "Monina"
+    },
+    {
+     "phon": "ir",
+     "he": "עִיר",
+     "mg": "Tanàna"
+    },
+    {
+     "phon": "student",
+     "he": "סְטוּדֶנְט",
+     "mg": "Mpianatra"
+    },
+    {
+     "phon": "nasui",
+     "he": "נָשׂוּי",
+     "mg": "Manambady"
+    },
+    {
+     "phon": "ravaq",
+     "he": "רַוָּק",
+     "mg": "Mpitovo/Tokan-tena"
+    },
+    {
+     "phon": "oved",
+     "he": "עוֹבֵד",
+     "mg": "Mpiasa/Miasa"
+    },
+    {
+     "phon": "ohev",
+     "he": "אוֹהֵב",
+     "mg": "Tia"
+    },
+    {
+     "phon": "lilmod",
+     "he": "לִלְמוֹד",
+     "mg": "Mianatra"
+    },
+    {
+     "phon": "medaber",
+     "he": "מְדַבֵּר",
+     "mg": "Miteny"
+    },
+    {
+     "phon": "ivrit",
+     "he": "עִבְרִית",
+     "mg": "Fiteny hebreo"
+    },
+    {
+     "phon": "tsarfatit",
+     "he": "צָרְפָתִית",
+     "mg": "Fiteny frantsay"
+    },
+    {
+     "phon": "lehakir",
+     "he": "לְהַכִּיר",
+     "mg": "Mifankahalala"
+    },
+    {
+     "phon": "yehudi",
+     "he": "יְהוּדִי",
+     "mg": "Jiosy"
+    },
+    {
+     "phon": "malagashi",
+     "he": "מָלָגָשִׁי",
+     "mg": "Malagasy"
+    },
+    {
+     "phon": "levad",
+     "he": "לְבַד",
+     "mg": "Irery"
+    },
+    {
+     "phon": "sameach",
+     "he": "שָׂמֵחַ",
+     "mg": "Faly"
+    },
+    {
+     "phon": "ayef",
+     "he": "עָיֵף",
+     "mg": "Vizana"
+    }
+   ],
+   "fr_phrases": [
+    "Je suis Yosef.",
+    "Mon nom est Daniel.",
+    "Je suis étudiant.",
+    "Je suis enseignante.",
+    "J’habite à Tel Aviv.",
+    "Je suis marié.",
+    "Je suis mariée.",
+    "Je suis célibataire.",
+    "Je travaille ici.",
+    "J’aime apprendre.",
+    "Je parle hébreu.",
+    "Je ne parle pas français.",
+    "Enchanté de connaître.",
+    "C’est moi.",
+    "Je suis juif.",
+    "Je suis malagasy.",
+    "Je suis ici seul.",
+    "Je suis content.",
+    "Je suis fatigué.",
+    "Je veux apprendre"
+   ],
+   "fr_vocabulaires": [
+    "Je",
+    "Nom",
+    "Mon nom",
+    "Habite",
+    "Ville",
+    "Étudiant",
+    "Marié",
+    "Célibataire",
+    "Travailleur/Travaille",
+    "Aime",
+    "Apprendre",
+    "Parle",
+    "Hébreu",
+    "Français",
+    "Connaître",
+    "Juif",
+    "Malgache",
+    "Seul",
+    "Joyeux",
+    "Fatigué"
+   ],
+   "type": "conversation"
+  },
+  {
+   "n": 3,
+   "phon": "lishol lishmo shel mishehu",
+   "he": "לִשְׁאוֹל לִשְׁמוֹ שֶׁל מִישֶׁהוּ",
+   "mg": "Manontany ny anaran’olona",
+   "phrases": [
+    {
+     "phon": "mah shimkha? (>lahy)",
+     "he": "מַה שִׁמְךָ?",
+     "mg": "Iza kay no anaranao?"
+    },
+    {
+     "phon": "mah shmekh? (>vavy)",
+     "he": "מַה שְׁמֵךְ?",
+     "mg": "Iza kay no anaranao?"
+    },
+    {
+     "phon": "eykh qorim lekha? (>lahy)",
+     "he": "אֵיךְ קוֹרְאִים לְךָ?",
+     "mg": "Iza izany no fiantsoana anao?"
+    },
+    {
+     "phon": "eykh qorim lakh? (>vavy)",
+     "he": "אֵיךְ קוֹרְאִים לָךְ?",
+     "mg": "Iza izany no fiantsoana anao?"
+    },
+    {
+     "phon": "mi atah? (>lahy)",
+     "he": "מִי אַתָּה?",
+     "mg": "Iza kay ianao?"
+    },
+    {
+     "phon": "mi at? (>vavy)",
+     "he": "מִי אַתְּ?",
+     "mg": "Iza kay ianao?"
+    },
+    {
+     "phon": "eykh qorim lo? (<lahy)",
+     "he": "אֵיךְ קוֹרְאִים לוֹ?",
+     "mg": "Iza kay no fiantsoana azy?"
+    },
+    {
+     "phon": "eykh qorim lah? (<vavy)",
+     "he": "אֵיךְ קוֹרְאִים לָהּ?",
+     "mg": "Iza kay no fiantsoana azy?"
+    },
+    {
+     "phon": "haim atah david?",
+     "he": "הַאִם אַתָּה דָּוִד?",
+     "mg": "Ianao ve no David?"
+    },
+    {
+     "phon": "mah shem hamishpachah shelkha?",
+     "he": "מַה שֵׁם הַמִּשְׁפָּחָה שֶׁלְּךָ?",
+     "mg": "Iza kay no anaram-pianakavianao?"
+    },
+    {
+     "phon": "eykh kotvim et hashem?",
+     "he": "אֵיךְ כּוֹתְבִים אֶת הַשֵּׁם?",
+     "mg": "Ahoana no fanoratra an’ilay anarana?"
+    },
+    {
+     "phon": "efshar leqabel et hashem shelkha?",
+     "he": "אֶפְשָׁר לְקַבֵּל אֶת הַשֵּׁם שֶׁלְּךָ?",
+     "mg": "Azo atao ve ny mba mahazo ny anaranao?"
+    },
+    {
+     "phon": "mah shmam?",
+     "he": "מַה שְׁמָם?",
+     "mg": "Iza kay no anaran’izy ireo?"
+    },
+    {
+     "phon": "shmi hu mosheh.",
+     "he": "שְׁמִי הוּא מֹשֶׁה.",
+     "mg": "Mosheh no anarako."
+    },
+    {
+     "phon": "qorim li sarah.",
+     "he": "קוֹרְאִים לִי שָׂרָה.",
+     "mg": "Sarah no fiantsoana ahy."
+    },
+    {
+     "phon": "mi zeh? (>lahy)",
+     "he": "מִי זֶה?",
+     "mg": "Iza io?"
+    },
+    {
+     "phon": "mi zot? (>vavy)",
+     "he": "מִי זֹאת?",
+     "mg": "Iza io?"
+    },
+    {
+     "phon": "shem yafeh.",
+     "he": "שֵׁם יָפֶה.",
+     "mg": "Anarana kanto."
+    },
+    {
+     "phon": "ani lo yodea et shmah.",
+     "he": "אֲנִי לֹא יוֹדֵעַ אֶת שְׁמָהּ.",
+     "mg": "Tsy fantatro ny anarany."
+    },
+    {
+     "phon": "eykh qorim lachaverah?",
+     "he": "אֵיךְ קוֹרְאִים לַחֲבֵרָה?",
+     "mg": "Iza kay no fiantsoana an’ilay namana vavy?"
+    }
+   ],
+   "vocabulaires": [
+    {
+     "phon": "mah",
+     "he": "מַה",
+     "mg": "Inona/Manao ahoana"
+    },
+    {
+     "phon": "mi",
+     "he": "מִי",
+     "mg": "Iza"
+    },
+    {
+     "phon": "shem",
+     "he": "שֵׁם",
+     "mg": "Anarana"
+    },
+    {
+     "phon": "mishpachah",
+     "he": "מִשְׁפָּחָה",
+     "mg": "Fianakaviana"
+    },
+    {
+     "phon": "qorim",
+     "he": "קוֹרְאִים",
+     "mg": "Miantso"
+    },
+    {
+     "phon": "eykh",
+     "he": "אֵיךְ",
+     "mg": "Ahoana"
+    },
+    {
+     "phon": "kotvim",
+     "he": "כּוֹתְבִים",
+     "mg": "Manoratra"
+    },
+    {
+     "phon": "lekha (>lahy)",
+     "he": "לְךָ",
+     "mg": "Anao"
+    },
+    {
+     "phon": "lakh (>vavy)",
+     "he": "לָךְ",
+     "mg": "Anao"
+    },
+    {
+     "phon": "lo (<lahy)",
+     "he": "לוֹ",
+     "mg": "Azy"
+    },
+    {
+     "phon": "lah (<vavy)",
+     "he": "לָהּ",
+     "mg": "Azy"
+    },
+    {
+     "phon": "li",
+     "he": "לִי",
+     "mg": "Ahy"
+    },
+    {
+     "phon": "atah (>lahy)",
+     "he": "אַתָּה",
+     "mg": "Ianao"
+    },
+    {
+     "phon": "at (>vavy)",
+     "he": "אַתְּ",
+     "mg": "Ianao"
+    },
+    {
+     "phon": "yafeh",
+     "he": "יָפֶה",
+     "mg": "Tsara tarehy/Kanto"
+    },
+    {
+     "phon": "chaver (lahy)",
+     "he": "חָבֵר",
+     "mg": "Namana/Sakaiza"
+    },
+    {
+     "phon": "chaverah (vavy)",
+     "he": "חֲבֵרָה",
+     "mg": "Namana/Sakaiza"
+    },
+    {
+     "phon": "yodea",
+     "he": "יוֹדֵעַ",
+     "mg": "Mahafantatra"
+    },
+    {
+     "phon": "efshar",
+     "he": "אֶפְשָׁר",
+     "mg": "Azo atao"
+    },
+    {
+     "phon": "zeh",
+     "he": "זֶה",
+     "mg": "Ity/Io"
+    }
+   ],
+   "fr_phrases": [
+    "Quel est ton nom? (m)",
+    "Quel est ton nom? (f)",
+    "Comment t’appelles-tu? (m)",
+    "Comment t’appelles-tu? (f)",
+    "Qui es-tu? (m)",
+    "Qui es-tu? (f)",
+    "Comment s’appelle-t-il?",
+    "Comment s’appelle-t-elle?",
+    "Es-tu David?",
+    "Quel est ton nom de famille?",
+    "Comment écrit-on le nom?",
+    "Puis-je avoir votre nom?",
+    "Quel est leur nom?",
+    "Mon nom est Moshé.",
+    "On m’appelle Sarah.",
+    "Qui est-ce?",
+    "Qui est-ce? (f)",
+    "Un beau nom.",
+    "Je ne connais pas son nom.",
+    "Comment s’appelle l’amie?"
+   ],
+   "fr_vocabulaires": [
+    "Quel/Quoi",
+    "Qui",
+    "Nom",
+    "Famille",
+    "Appelant/Appeler",
+    "Comment",
+    "Écrit/Écrivant",
+    "À toi (m)",
+    "À toi (f)",
+    "À lui",
+    "À elle",
+    "À moi",
+    "Tu (m)",
+    "Tu (f)",
+    "Joli",
+    "Ami",
+    "Amie",
+    "Savoir",
+    "Possible/Puis-je",
+    "Ce/Ceci"
+   ],
+   "type": "conversation"
+  },
+  {
+   "n": 4,
+   "phon": "lesaper meayin ani",
+   "he": "לְסַפֵּר מֵאַיִן אֲנִי",
+   "mg": "Mitantara hoe avy aiza aho",
+   "phrases": [
+    {
+     "phon": "meayin atah? (>lahy)",
+     "he": "מֵאַיִן אַתָּה?",
+     "mg": "Avy aiza ianao?"
+    },
+    {
+     "phon": "meayin at? (>vavy)",
+     "he": "מֵאַיִן אַתְּ?",
+     "mg": "Avy aiza ianao?"
+    },
+    {
+     "phon": "ani mitsarfat.",
+     "he": "אֲנִי מִצָּרְפַת.",
+     "mg": "Avy any Frantsa aho."
+    },
+    {
+     "phon": "ani miyisrael.",
+     "he": "אֲנִי מִיִּשְׂרָאֵל.",
+     "mg": "Avy any Isiraely aho."
+    },
+    {
+     "phon": "ani mimadagasqar.",
+     "he": "אֲנִי מִמָּדָגַסְקָר.",
+     "mg": "Avy any Madagasikara aho."
+    },
+    {
+     "phon": "meeyzo ir atah?",
+     "he": "מֵאֵיזוֹ עִיר אַתָּה?",
+     "mg": "Avy amin’ny tanàna inona ianao?"
+    },
+    {
+     "phon": "ani mipariz.",
+     "he": "אֲנִי מִפָּרִיז.",
+     "mg": "Avy any Paris aho."
+    },
+    {
+     "phon": "ani meantananarivo.",
+     "he": "אֲנִי מֵאַנְטָנָנָרִיבוֹ.",
+     "mg": "Avy any Antananarivo aho."
+    },
+    {
+     "phon": "eyfoh noladta?",
+     "he": "אֵיפֹה נוֹלַדְתָּ?",
+     "mg": "Taiza ianao no teraka?"
+    },
+    {
+     "phon": "noladti bemaroqo.",
+     "he": "נוֹלַדְתִּי בְּמָרוֹקוֹ.",
+     "mg": "Teraka tany Maraoka aho."
+    },
+    {
+     "phon": "haim atah mikan?",
+     "he": "הַאִם אַתָּה מִכָּאן?",
+     "mg": "Avy eto ve ianao?"
+    },
+    {
+     "phon": "lo, ani tayar.",
+     "he": "לֹא, אֲנִי תַּיָּיר.",
+     "mg": "Tsia, fa mpizahatany aho."
+    },
+    {
+     "phon": "ani gar birushalayim.",
+     "he": "אֲנִי גָּר בִּירוּשָׁלַיִם.",
+     "mg": "Monina any Yerushalayim aho."
+    },
+    {
+     "phon": "meayin hem?",
+     "he": "מֵאַיִן הֵם?",
+     "mg": "Avy aiza izy ireo?"
+    },
+    {
+     "phon": "hem meartsot habrit.",
+     "he": "הֵם מֵאַרְצוֹת הַבְּרִית.",
+     "mg": "Avy any Etazonia izy ireo."
+    },
+    {
+     "phon": "meayin hechaver shelkha?",
+     "he": "מֵאַיִן הֶחָבֵר שֶׁלְּךָ?",
+     "mg": "Avy aiza ny namanao?"
+    },
+    {
+     "phon": "hu miqanadah.",
+     "he": "הוּא מִקָּנָדָה.",
+     "mg": "Avy any Kanada izy."
+    },
+    {
+     "phon": "ani geeh baarets sheli.",
+     "he": "אֲנִי גֵּאֶה בָּאָרֶץ שֶׁלִּי.",
+     "mg": "Mirehareha amin’ny fireneko aho."
+    },
+    {
+     "phon": "eyfoh zeh?",
+     "he": "אֵיפֹה זֶה?",
+     "mg": "Aiza izany?"
+    },
+    {
+     "phon": "zeh rachoq mipoh.",
+     "he": "זֶה רָחוֹק מִפֹּה.",
+     "mg": "Lavitra miala avy eto izany."
+    }
+   ],
+   "vocabulaires": [
+    {
+     "phon": "meayin",
+     "he": "מֵאַיִן",
+     "mg": "Avy aiza"
+    },
+    {
+     "phon": "mi",
+     "he": "מִ...",
+     "mg": "Avy any"
+    },
+    {
+     "phon": "tsarfat",
+     "he": "צָרְפַת",
+     "mg": "Frantsa"
+    },
+    {
+     "phon": "yisrael",
+     "he": "יִשְׂרָאֵל",
+     "mg": "Isiraely"
+    },
+    {
+     "phon": "madagasqar",
+     "he": "מָדָגַסְקָר",
+     "mg": "Madagasikara"
+    },
+    {
+     "phon": "ir",
+     "he": "עִיר",
+     "mg": "Tanàna"
+    },
+    {
+     "phon": "eyfoh",
+     "he": "אֵיפֹה",
+     "mg": "Aiza"
+    },
+    {
+     "phon": "noladti",
+     "he": "נוֹלַדְתִּי",
+     "mg": "Teraka aho"
+    },
+    {
+     "phon": "tayar",
+     "he": "תַּיָּיר",
+     "mg": "Mpizahatany"
+    },
+    {
+     "phon": "erets",
+     "he": "אֶרֶץ",
+     "mg": "Firenena/Tany"
+    },
+    {
+     "phon": "artsot habrit",
+     "he": "אַרְצוֹת הַבְּרִית",
+     "mg": "Etazonia"
+    },
+    {
+     "phon": "kan",
+     "he": "כָּאן",
+     "mg": "Eto"
+    },
+    {
+     "phon": "poh",
+     "he": "פֹּה",
+     "mg": "Eto"
+    },
+    {
+     "phon": "sham",
+     "he": "שָׁם",
+     "mg": "Any"
+    },
+    {
+     "phon": "rachoq",
+     "he": "רָחוֹק",
+     "mg": "Lavitra"
+    },
+    {
+     "phon": "qarov",
+     "he": "קָרוֹב",
+     "mg": "Akaiky"
+    },
+    {
+     "phon": "lamah",
+     "he": "לָמָה",
+     "mg": "Nahoana"
+    },
+    {
+     "phon": "maroqo",
+     "he": "מָרוֹקוֹ",
+     "mg": "Maraoka"
+    },
+    {
+     "phon": "geeh",
+     "he": "גֵּאֶה",
+     "mg": "Mirehareha"
+    },
+    {
+     "phon": "chaver",
+     "he": "חָבֵר",
+     "mg": "Namana"
+    }
+   ],
+   "fr_phrases": [
+    "D’où viens-tu? (m)",
+    "D’où viens-tu? (f)",
+    "Je viens de France.",
+    "Je viens d’Israël.",
+    "Je viens de Madagascar.",
+    "De quelle ville es-tu?",
+    "Je suis de Paris.",
+    "Je suis d’Antananarivo.",
+    "Où es-tu né?",
+    "Je suis né au Maroc.",
+    "Es-tu d’ici?",
+    "Non, je suis touriste.",
+    "J’habite à Jérusalem.",
+    "D’où viennent-ils?",
+    "Ils viennent des USA.",
+    "D’où vient ton ami?",
+    "Il vient du Canada",
+    "Je suis fier de mon pays.",
+    "Où est-ce?",
+    "C’est loin d’ici."
+   ],
+   "fr_vocabulaires": [
+    "D’où",
+    "De/Depuis",
+    "France",
+    "Israël",
+    "Madagascar",
+    "Ville",
+    "Où",
+    "Je suis né",
+    "Touriste",
+    "Pays/Terre",
+    "USA",
+    "Ici",
+    "Ici",
+    "Là-bas",
+    "Loin",
+    "Proche",
+    "Pourquoi",
+    "Maroc",
+    "Fier",
+    "Ami"
+   ],
+   "type": "conversation"
+  },
+  {
+   "n": 5,
+   "phon": "lehachlif misperey telefon",
+   "he": "לְהַחְלִיף מִסְפְּרֵי טֶלֶפוֹן",
+   "mg": "Mifanakalo | mifanome laharan’ny finday",
+   "phrases": [
+    {
+     "phon": "mah mispar hatelefon shelkha?",
+     "he": "מַה מִסְפַּר הַטֶּלֶפוֹן שֶׁלְּךָ?",
+     "mg": "Firy ny laharan’ny findainao?"
+    },
+    {
+     "phon": "yesh lekha telefon?",
+     "he": "יֵשׁ לְךָ טֶלֶפוֹן?",
+     "mg": "Manana finday ve ianao?"
+    },
+    {
+     "phon": "efshar leqabel et hamispar shelkha?",
+     "he": "אֶפְשָׁר לְקַבֵּל אֶת הַמִּסְפָּר שֶׁלָּךְ?",
+     "mg": "Azo atao ve ny mahazo ny laharanao?"
+    },
+    {
+     "phon": "hamispar sheli hu...",
+     "he": "הַמִּסְפָּר שֶׁלִּי הוּא...",
+     "mg": "Ny laharako dia..."
+    },
+    {
+     "phon": "ani rotseh likhtov et hamispar.",
+     "he": "אֲנִי רוֹצֶה לִכְתּוֹב אֶת הַמִּסְפָּר.",
+     "mg": "Te hanoratra an’ilay laharana aho."
+    },
+    {
+     "phon": "tishlach li hodaah.",
+     "he": "תִּשְׁלַח לִי הוֹדָעָה.",
+     "mg": "Handefaso hafatra aho."
+    },
+    {
+     "phon": "ani etqasher eleykha.",
+     "he": "אֲנִי אֶתְקַשֵּׁר אֵלֶיךָ.",
+     "mg": "Aleo fa hiantso anao aho."
+    },
+    {
+     "phon": "yesh lekha WhatsApp?",
+     "he": "יֵשׁ לְךָ וָואטְסְאַפּ?",
+     "mg": "Manana WhatsApp ve ianao?"
+    },
+    {
+     "phon": "mah haqod?",
+     "he": "מַה הַקּוֹד?",
+     "mg": "Inona ilay kaody?"
+    },
+    {
+     "phon": "hatelefon sheli chadash.",
+     "he": "הַטֶּלֶפוֹן שֶׁלִי חָדָשׁ.",
+     "mg": "Vaovao ny findaiko."
+    },
+    {
+     "phon": "eyn li solelah.",
+     "he": "אֵין לִי סוֹלְלָה.",
+     "mg": "Tsy misy vatoaratra aho."
+    },
+    {
+     "phon": "eykh mechayegim?",
+     "he": "אֵיךְ מְחַיְּיגִים?",
+     "mg": "Ahoana no hiantsoana amin’ny finday?"
+    },
+    {
+     "phon": "zeh hamispar shel habayit.",
+     "he": "זֶה הַמִּסְפָּר שֶׁל הַבַּית.",
+     "mg": "Laharan’ny trano ity."
+    },
+    {
+     "phon": "hatelefon sheli lo oved.",
+     "he": "הַטֶּלֶפוֹן שֶׁלִּי לֹא עוֹבֵד.",
+     "mg": "Tsy mandeha ny findaiko."
+    },
+    {
+     "phon": "ani ekhtov lekha.",
+     "he": "אֲנִי אֶכְתּוֹב לְךָ.",
+     "mg": "Aleo fa hanoratra ho anao aho."
+    },
+    {
+     "phon": "todah al hamispar.",
+     "he": "תּוֹדָה עַל הַמִּסְפָּר.",
+     "mg": "Misaotra ny amin’ilay laharana."
+    },
+    {
+     "phon": "nihyeh beqesher.",
+     "he": "נִהְיֶה בְּקֶשֶׁר.",
+     "mg": "Aleo mifandray foana isika."
+    },
+    {
+     "phon": "efshar lehitqasher akhshav?",
+     "he": "אֶפְשָׁר לְהִתְקַשֵּׁר עַכְשָׁיו?",
+     "mg": "Azo atao ve ny miantso izao?"
+    },
+    {
+     "phon": "ani mechakeh latelefon.",
+     "he": "אֲנִי מְחַכֶּה לַטֶּלֶפוֹן.",
+     "mg": "Miandry ny antso amin’ny finday aho."
+    },
+    {
+     "phon": "eyn li telefon poh.",
+     "he": "אֵין לִי טֶלֶפוֹן פֹּה.",
+     "mg": "Tsy manana finday aho eto."
+    }
+   ],
+   "vocabulaires": [
+    {
+     "phon": "mispar",
+     "he": "מִסְפָּר",
+     "mg": "Laharana"
+    },
+    {
+     "phon": "telefon",
+     "he": "טֶלֶפוֹן",
+     "mg": "Finday"
+    },
+    {
+     "phon": "nayad",
+     "he": "נַיָּיד",
+     "mg": "Entin-tanana"
+    },
+    {
+     "phon": "hodaah",
+     "he": "הוֹדָעָה",
+     "mg": "Hafatra"
+    },
+    {
+     "phon": "lehitqasher",
+     "he": "לְהִתְקַשֵּׁר",
+     "mg": "Miantso"
+    },
+    {
+     "phon": "qesher",
+     "he": "קֶשֶׁר",
+     "mg": "Fifandraisana"
+    },
+    {
+     "phon": "likhtov",
+     "he": "לִכְתּוֹב",
+     "mg": "Manoratra"
+    },
+    {
+     "phon": "chadash",
+     "he": "חָדָשׁ",
+     "mg": "Vaovao"
+    },
+    {
+     "phon": "solelah",
+     "he": "סוֹלְלָה",
+     "mg": "Vatoaratra"
+    },
+    {
+     "phon": "bayit",
+     "he": "בַּית",
+     "mg": "Trano"
+    },
+    {
+     "phon": "oved",
+     "he": "עוֹבֵד",
+     "mg": "Mandeha/Miasa"
+    },
+    {
+     "phon": "sheli",
+     "he": "שֶׁלִּי",
+     "mg": "Ahy"
+    },
+    {
+     "phon": "shelkha (>lahy)",
+     "he": "שֶׁלְּךָ",
+     "mg": "Anao"
+    },
+    {
+     "phon": "shelakh (>vavy)",
+     "he": "שֶׁלָּךְ",
+     "mg": "Anao"
+    },
+    {
+     "phon": "qod",
+     "he": "קּוֹד",
+     "mg": "Kaody"
+    },
+    {
+     "phon": "efshar",
+     "he": "אֶפְשָׁר",
+     "mg": "Azo atao"
+    },
+    {
+     "phon": "latet",
+     "he": "לָתֵת",
+     "mg": "Manome"
+    },
+    {
+     "phon": "lishloach",
+     "he": "לִשְׁלוֹחַ",
+     "mg": "Mandefa"
+    },
+    {
+     "phon": "akhshav",
+     "he": "עַכְשָׁיו",
+     "mg": "Ankehitriny"
+    },
+    {
+     "phon": "mechakeh",
+     "he": "מְחַכֶּה",
+     "mg": "Miandry"
+    }
+   ],
+   "fr_phrases": [
+    "Quel est ton numéro?",
+    "As-tu un téléphone?",
+    "Puis-je avoir ton numéro?",
+    "Mon numéro est...",
+    "Je veux écrire le numéro.",
+    "Envoie-moi un message.",
+    "Je t’appellerai.",
+    "As-tu WhatsApp?",
+    "Quel est le code?",
+    "Mon téléphone est neuf.",
+    "Je n’ai plus de batterie.",
+    "Comment compose-t-on le numéro?",
+    "C’est le numéro de la maison.",
+    "Mon téléphone ne marche pas.",
+    "Je t’écrirai.",
+    "Merci pour le numéro.",
+    "On reste en contact.",
+    "Peut-on appeler maintenant?",
+    "J’attends l’appel.",
+    "Je n’ai pas de téléphone ici."
+   ],
+   "fr_vocabulaires": [
+    "Numéro",
+    "Téléphone",
+    "Mobile",
+    "Message",
+    "Appeler",
+    "Contact",
+    "Écrire",
+    "Neuf/Nouveau",
+    "Batterie",
+    "Maison",
+    "Marche/Travaille",
+    "À moi",
+    "À toi (m)",
+    "À toi (f)",
+    "Code",
+    "Possible",
+    "Donner",
+    "Envoyer",
+    "Maintenant",
+    "Attend"
+   ],
+   "type": "conversation"
+  }
+ ]
+}

@@ -1,0 +1,628 @@
+<!DOCTYPE html>
+<html lang="mg">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tefy — HLI</title>
+<link rel="stylesheet" href="css/style.css">
+<meta name="theme-color" content="#9a3b0a">
+<style id="dynamicFontFaces"></style>
+</head>
+<body class="tefy-body">
+<div id="splash" role="status" aria-label="Miandry kely…">
+  <img class="splash-img" src="Splash.png" alt="" onerror="this.remove()">
+  <div class="splash-box">
+    <div class="splash-title">Lilmod Ivrit Bereshet</div>
+    <div class="splash-sub">Fitsipiteny • Karajia • Sombin-tantara</div>
+    <div class="splash-loader" aria-hidden="true"></div>
+    <p class="splash-wait">Miandrasà kely aazafady…</p>
+  </div>
+</div>
+
+<header class="tefy-header">
+  <div class="tefy-header-inner">
+    <div class="tefy-brand">
+      <div class="logo brand-logo">⚙</div>
+      <div>
+        <h1>Tefy</h1>
+        <p>Amboary ny fisehon'ny fampiharana, dia tsindrio ny <b>Tahirizo</b> any ambany.</p>
+      </div>
+    </div>
+    <a class="back-link" href="index.html">← Miverina amin'ny lesona</a>
+  </div>
+</header>
+
+<main class="tefy-page">
+  <section class="tefy-card">
+    <h2>Mampakatra fanehoan-tsoratra</h2>
+    <p>Mifidiana rakitra fanehoan-tsoratra avy amin'ny fitaovanao (TTF, OTF, WOFF, WOFF2), fidio izay karazana soratra hampiasana azy, dia tsindrio ny <b>Tahirizo</b>.</p>
+    <div class="tefy-grid">
+      <div class="field">
+        <label for="fontFile">Rakitra fanehoan-tsoratra</label>
+        <input id="fontFile" type="file" accept=".ttf,.otf,.woff,.woff2,font/ttf,font/otf,font/woff,font/woff2">
+      </div>
+      <div class="field">
+        <label for="fontName">Anaran'ny fanehoan-tsoratra</label>
+        <input id="fontName" type="text" placeholder="Ohatra: David, Frank Ruhl Libre">
+      </div>
+      <div class="field">
+        <label for="fontKind">Ho an'ny karazana soratra</label>
+        <select id="fontKind">
+          <option value="he">Hebreo</option>
+          <option value="pron">Fanononana</option>
+          <option value="fr">Frantsay</option>
+          <option value="mg">Malagasy</option>
+          <option value="all">Rehetra</option>
+        </select>
+      </div>
+      <div class="field field-btn">
+        <label>&nbsp;</label>
+        <button id="saveFontBtn" class="btn-save" type="button">✓ Tahirizo ny fanehoan-tsoratra</button>
+      </div>
+    </div>
+    <p class="note" id="fontStatus"></p>
+    <p class="note" id="bundledFontsStatus"></p>
+    <div id="fontLibrary" class="font-library"></div>
+  </section>
+
+  <section class="tefy-card">
+    <h2>Fihaingon-tsoratra sy Lokon-tsoratra</h2>
+    <p>Samihafa ny tefy ho an'ny soratra tsirairay. Fidio ao amin'ny lisitra ny fanehoan-tsoratra voatahiry, dia tehirizo amin'ny Tahirizo any ambany.</p>
+    <p>Fidio ao amin'ny lisitra ny fanehoan-tsoratra voatahiry, dia tehirizo amin'ny <b>Tahirizo</b> any ambany.</p>
+    <div id="textSettings"></div>
+  </section>
+
+  <section class="tefy-card">
+    <h2>Tefy fampisehoana — Pejy fandraisana</h2>
+    <p>Mariho ny banga anaty efajoro raha hisafidy ny hampiseho ny Pejy fandraisana, misy ny safidy hampiseho soratra tiana haseho anaty fampiharana.</p>
+    <div class="tefy-grid">
+      <div class="field">
+        <label class="chk-label"><input type="checkbox" id="showWelcome" checked> Asehoy ny "Pejy fandraisana" rehefa misokatra ny fampiharana</label>
+        <p class="note">Raha toa ka tsy voamarika mivantana amin'ny Lesona 1 ny fampiharana.</p>
+      </div>
+      <div class="field">
+        <label>Tsanganana aseho voalohany</label>
+        <div class="seg">
+          <label><input type="checkbox" id="col-pron" checked> Fanononana</label>
+          <label><input type="checkbox" id="col-he" checked> Hebreo</label>
+          <label><input type="checkbox" id="col-fr" checked> Frantsay</label>
+          <label><input type="checkbox" id="col-mg" checked> Malagasy</label>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="tefy-card">
+    <h2>Alon-doko</h2>
+    <p>Fidio ny alon-doko sy ny lokon'ny fampiharana miseho</p>
+    <div class="tefy-grid">
+      <div class="field">
+        <label>Alon-doko</label>
+        <div class="seg" role="radiogroup">
+          <label><input type="radio" name="theme" value="light"> Alon-doko mazava</label>
+          <label><input type="radio" name="theme" value="dark"> Alon-doko matroka</label>
+        </div>
+      </div>
+      <div class="field">
+        <label for="brandColor">Alon-doko fototra</label>
+        <input id="brandColor" type="color" value="#9a3b0a">
+      </div>
+      <div class="field">
+        <label for="bgColor">Lokon'ny lafika</label>
+        <input id="bgColor" type="color" value="#f7f3ec">
+      </div>
+      <div class="field">
+        <label for="cardColor">Lokon'ny karatra</label>
+        <input id="cardColor" type="color" value="#ffffff">
+      </div>
+      <div class="field">
+        <label for="accentColor">Lokon'ny lohateny hebreo</label>
+        <input id="accentColor" type="color" value="#b45309">
+      </div>
+    </div>
+  </section>
+
+  <section class="tefy-card">
+    <h2>Topi-maso</h2>
+    <p>Ity no ho fisehon'ny lesona rehefa voatahiry ny tefy.</p>
+    <div class="tefy-preview" id="tefyPreviewBox">
+      <div class="pv-he he-cell" dir="rtl" lang="he">שָׁלוֹם.</div>
+      <div class="pv-pron pron">shalom.</div>
+      <div class="pv-fr col-fr">Bonjour.</div>
+      <div class="pv-mg col-mg">Fiadanana.</div>
+    </div>
+  </section>
+
+  <div class="tefy-actions">
+    <button id="saveBtn" class="btn-save" type="button">✓ Tahirizo</button>
+    <button id="resetBtn" class="btn-reset" type="button">Averina amin'ny tefy mahazatra</button>
+    <span id="saveStatus" class="save-status" role="status"></span>
+  </div>
+</main>
+
+<script>
+(function(){
+var KEY='lilmod_settings', FONTKEY='lilmod_fonts';
+var KINDS=[
+  {id:'he', label:'Hebreo', sample:'שָׁלוֹם.', sampleClass:'he', fallback:'serif'},
+  {id:'pron', label:'Fanononana', sample:'shalom.', sampleClass:'', fallback:'sans-serif'},
+  {id:'fr', label:'Frantsay', sample:'Bonjour.', sampleClass:'', fallback:'sans-serif'},
+  {id:'mg', label:'Malagasy', sample:'Fiadanana.', sampleClass:'', fallback:'sans-serif'}
+];
+var DEFAULTS={
+  theme:'light',brand:'#9a3b0a',bg:'#f7f3ec',card:'#ffffff',accent:'#b45309',
+  showWelcome:true,cols:{pron:true,he:true,fr:true,mg:true},
+  he:{style:'normal',weight:'700',size:26,color:'#b45309',font:'David'},
+  pron:{style:'italic',weight:'400',size:15,color:'#334155',font:'Roboto Condensed Light'},
+  fr:{style:'normal',weight:'400',size:15,color:'#1a2233',font:'Georgia'},
+  mg:{style:'normal',weight:'400',size:15,color:'#1a2233',font:'Cambria'}
+};
+
+// Map default font names to their known local file candidates in fonts/ so they always load offline too
+// Dossier tena izy: HebrewFonts/ sy LatinaFonts/ (tsy fonts/ intsony).
+// Ny habaka anaty anaran-drakitra dia %20, sao tsy hitan'ny navigateur/GitHub Pages.
+var DEFAULT_FONT_DEFS = [
+  { name: 'Ezra SIL', kinds: ['he'], files: ['HebrewFonts/Ezra%20SIL.ttf', 'HebrewFonts/EzraSIL.ttf'] },
+  { name: 'Playpen Variable', kinds: ['he'], files: ['HebrewFonts/Playpen%20Variable.ttf', 'HebrewFonts/PlaypenVariable.ttf'] },
+  { name: 'David', kinds: ['he'], files: ['HebrewFonts/David.ttf'] },
+  { name: 'Lashon Qodesh', kinds: ['he'], files: ['HebrewFonts/Lashon%20Qodesh.ttf', 'HebrewFonts/LashonQodesh.ttf'] },
+  { name: 'Lashon Megilah', kinds: ['he'], files: ['HebrewFonts/Lashon%20Megilah.ttf', 'HebrewFonts/LashonMegilah.ttf'] },
+  { name: 'Lashon Pictography', kinds: ['he'], files: ['HebrewFonts/Lashon%20Pictography.ttf', 'HebrewFonts/LashonPictography.ttf'] },
+  { name: 'Roboto Condensed Light', kinds: ['pron', 'fr', 'mg'], files: ['LatinaFonts/RobotoCondensed-Light.ttf', 'LatinaFonts/Roboto%20Condensed%20Light.ttf'] },
+  { name: 'Perpetua', kinds: ['pron', 'fr', 'mg'], files: ['LatinaFonts/Perpetua.ttf'] },
+  { name: 'Georgia', kinds: ['pron', 'fr', 'mg'], files: ['LatinaFonts/Georgia.ttf'] },
+  { name: 'Cambria', kinds: ['pron', 'fr', 'mg'], files: ['LatinaFonts/Cambria.ttf'] }
+];
+
+var DEFAULT_FONT_NAMES = DEFAULT_FONT_DEFS.map(function(d){ return d.name; });
+var kindsFor = {};
+DEFAULT_FONT_DEFS.forEach(function(d){ kindsFor[d.name] = d.kinds; });
+
+function normalizeFontKey(s){
+  return String(s||'').toLowerCase().replace(/[\s\-_]+/g,'').replace(/\.[^.]+$/,'');
+}
+function matchDefaultDef(name){
+  var nk = normalizeFontKey(name);
+  for(var i=0;i<DEFAULT_FONT_DEFS.length;i++){
+    if(normalizeFontKey(DEFAULT_FONT_DEFS[i].name) === nk) return DEFAULT_FONT_DEFS[i];
+  }
+  return null;
+}
+function isDefaultFont(name){
+  return !!matchDefaultDef(name);
+}
+
+function loadSettings(){
+  try{
+    var s=JSON.parse(localStorage.getItem(KEY)||'null');
+    if(!s)return JSON.parse(JSON.stringify(DEFAULTS));
+    var out=JSON.parse(JSON.stringify(DEFAULTS));
+    Object.assign(out,s);
+    KINDS.forEach(function(k){out[k.id]=Object.assign({},DEFAULTS[k.id],s[k.id]||{}); if(!out[k.id].font) out[k.id].font=DEFAULTS[k.id].font;});
+    if(!out.cols) out.cols=Object.assign({},DEFAULTS.cols);
+    return out;
+  }catch(e){return JSON.parse(JSON.stringify(DEFAULTS));}
+}
+function loadFonts(){
+  try{
+    var f=JSON.parse(localStorage.getItem(FONTKEY)||'[]');
+    return Array.isArray(f)?f:[];
+  }catch(e){return [];}
+}
+function saveFonts(f){
+  var onlyUser=(f||[]).filter(function(x){
+    return !x.isDefault && !x.bundled && !isDefaultFont(x.name);
+  });
+  localStorage.setItem(FONTKEY,JSON.stringify(onlyUser));
+}
+
+var S=loadSettings(), FONTS=loadFonts();
+var _injectedFaces = {};
+
+function injectFontFaceCSS(name, src){
+  if(!name || !src) return;
+  var key = name + '::' + src.slice(0, 64);
+  if(_injectedFaces[key]) return;
+  _injectedFaces[key] = true;
+  var styleEl = document.getElementById('dynamicFontFaces');
+  if(!styleEl) return;
+  var cleanName = String(name).replace(/"/g, '\\"');
+  var cleanSrc = (/^(data:|blob:|https?:|\/|\.\.?\/|fonts\/|HebrewFonts\/|LatinaFonts\/|assets\/)/i.test(src) || src.indexOf('url(')===0)
+    ? (src.indexOf('url(')===0 ? src : 'url("' + src.replace(/"/g, '') + '")')
+    : src;
+  // Support variable font weight ranges (100 900) so Playpen Variable works for both normal and bold
+  styleEl.textContent += '\n@font-face { font-family: "' + cleanName + '"; src: ' + cleanSrc + '; font-weight: 100 900; font-style: normal italic; font-display: swap; }';
+}
+
+function registerFont(name, src){
+  if(!name || !src) return Promise.resolve(false);
+  injectFontFaceCSS(name, src);
+  try{
+    var sourceVal = (/^(data:|blob:|https?:|\/|\.\.?\/|fonts\/|HebrewFonts\/|LatinaFonts\/|assets\/)/i.test(src) || src.indexOf('url(')===0)
+      ? (src.indexOf('url(')===0 ? src : 'url("'+src.replace(/"/g,'')+'")')
+      : src;
+    var ff = new FontFace(name, sourceVal, { weight: '100 900' });
+    return ff.load().then(function(loaded){
+      document.fonts.add(loaded);
+      applyPreview();
+      return true;
+    }).catch(function(){
+      return false;
+    });
+  }catch(e){
+    return Promise.resolve(false);
+  }
+}
+
+function registerFontCandidates(name, files){
+  if(!files || !files.length) return;
+  var idx = 0;
+  function tryNext(){
+    if(idx >= files.length) return;
+    var url = files[idx++];
+    registerFont(name, url).then(function(ok){
+      if(!ok) tryNext();
+    });
+  }
+  tryNext();
+}
+
+function mergeBundled(){
+  var b = window.__BUNDLED_FONTS || [];
+  b.forEach(function(f){
+    if(!f || !f.name) return;
+    var matched = matchDefaultDef(f.name);
+    var canonicalName = matched ? matched.name : f.name;
+    var ex = FONTS.find(function(x){ return normalizeFontKey(x.name) === normalizeFontKey(canonicalName); });
+    var def = (f.isDefault === true) || !!matched;
+    var fk = Array.isArray(f.kinds) && f.kinds.length ? f.kinds : (matched ? matched.kinds : ['all']);
+    var src = f.data || f.url || f.path || f.file || '';
+    if(!ex){
+      FONTS.push({name: canonicalName, data: f.data||'', url: src, kinds: fk, bundled: true, isDefault: def});
+    }else{
+      ex.name = canonicalName;
+      if(f.data) ex.data = f.data;
+      if(src) ex.url = src;
+      ex.kinds = fk;
+      ex.isDefault = def;
+      ex.bundled = true;
+    }
+    if(src) registerFont(canonicalName, src);
+  });
+
+  DEFAULT_FONT_DEFS.forEach(function(d){
+    var ex = FONTS.find(function(x){ return normalizeFontKey(x.name) === normalizeFontKey(d.name); });
+    if(!ex){
+      FONTS.push({name: d.name, data: '', url: '', kinds: d.kinds, bundled: true, isDefault: true});
+    }else{
+      ex.name = d.name;
+      ex.kinds = d.kinds;
+      ex.bundled = true;
+      ex.isDefault = true;
+    }
+    if(!ex || (!ex.data && !ex.url)){
+      registerFontCandidates(d.name, d.files);
+    }
+  });
+}
+
+var pendingFont=null;
+function styleParts(v){
+  if(v==='bold')return{style:'normal',weight:'700'};
+  if(v==='italic')return{style:'italic',weight:'400'};
+  if(v==='bolditalic')return{style:'italic',weight:'700'};
+  return{style:'normal',weight:'400'};
+}
+function currentStyle(v){
+  if(v.style==='italic'&&v.weight==='700')return'bolditalic';
+  if(v.weight==='700')return'bold';
+  if(v.style==='italic')return'italic';
+  return'normal';
+}
+
+FONTS.forEach(function(f){ registerFont(f.name, f.data || f.url); });
+mergeBundled();
+window.addEventListener('lilmod-fonts-ready',function(){
+  mergeBundled();
+  renderLibrary();
+  renderFontLists();
+  applyPreview();
+  var st=document.getElementById('bundledFontsStatus');
+  if(st) st.textContent='✓ Fonts avy amin\'ny dossier: '+(window.__BUNDLED_FONTS||[]).length+' hita.';
+});
+
+function fontsFor(kind){
+  return FONTS.filter(function(f){
+    var k=f.kinds||['all'];
+    return k.indexOf(kind)>=0||k.indexOf('all')>=0;
+  });
+}
+function escHtml(s){
+  return String(s||'').replace(/&/g,'&amp;').replace(/</g,'&lt;').replace(/>/g,'&gt;').replace(/"/g,'&quot;');
+}
+function fontStack(fontName, fallback){
+  if(!fontName) return fallback;
+  return "'" + String(fontName).replace(/'/g,"\\'") + "', " + fallback;
+}
+
+function applyPreview(){
+  var r=document.documentElement.style;
+  r.setProperty('--brand',S.brand);
+  r.setProperty('--bg',S.bg);
+  r.setProperty('--card',S.card);
+  r.setProperty('--he-color',S.he.color);
+  r.setProperty('--pron-color',S.pron.color);
+  r.setProperty('--fr-color',S.fr.color);
+  r.setProperty('--mg-color',S.mg.color);
+  r.setProperty('--he-size',S.he.size+'px');
+  r.setProperty('--pron-size',S.pron.size+'px');
+  r.setProperty('--fr-size',S.fr.size+'px');
+  r.setProperty('--mg-size',S.mg.size+'px');
+
+  var pvBox = document.getElementById('tefyPreviewBox');
+  if(pvBox){
+    pvBox.style.setProperty('background-color', S.card, 'important');
+    pvBox.style.setProperty('border-color', S.brand, 'important');
+  }
+
+  KINDS.forEach(function(k){
+    var p=styleParts(currentStyle(S[k.id]));
+    r.setProperty('--'+k.id+'-style',p.style);
+    r.setProperty('--'+k.id+'-weight',p.weight);
+    var stack=fontStack(S[k.id].font, k.fallback);
+    if(k.id==='he') r.setProperty('--font-hebrew', stack);
+    else r.setProperty('--font-'+k.id, stack);
+
+    var pv=document.querySelector('.pv-'+k.id);
+    if(pv){
+      // Use !important so external css/style.css rules on .pv-he / .he-cell cannot override the live preview
+      pv.style.setProperty('font-family', stack, 'important');
+      pv.style.setProperty('font-size', S[k.id].size+'px', 'important');
+      pv.style.setProperty('color', S[k.id].color, 'important');
+      pv.style.setProperty('font-style', p.style, 'important');
+      pv.style.setProperty('font-weight', p.weight, 'important');
+      pv.style.setProperty('font-variation-settings', '"wght" ' + p.weight, 'important');
+    }
+  });
+  document.body.classList.toggle('dark', S.theme==='dark');
+}
+
+function renderLibrary(){
+  var box=document.getElementById('fontLibrary');
+  var seen={}; var userFonts=[];
+  FONTS.forEach(function(f){
+    if(seen[f.name]) return;
+    seen[f.name]=1;
+    var def=f.isDefault||f.bundled||isDefaultFont(f.name);
+    if(!def) userFonts.push(f.name);
+  });
+  if(!userFonts.length){
+    box.innerHTML='<p class="note">Tsy mbola misy fanehoan-tsoratra nampidirinao.</p>';
+    return;
+  }
+  box.innerHTML='<ul class="font-names">'+userFonts.map(function(n){
+    return '<li><span>'+escHtml(n)+'</span><button class="btn-del" type="button" data-del="'+escHtml(n)+'" aria-label="Fafao '+escHtml(n)+'">\u00d7</button></li>';
+  }).join('')+'</ul>';
+  box.querySelectorAll('[data-del]').forEach(function(b){
+    b.addEventListener('click',function(){
+      var name=b.getAttribute('data-del');
+      if(isDefaultFont(name)){
+        document.getElementById('fontStatus').textContent='Tsy azo fafana ny font default: '+name+'.';
+        return;
+      }
+      FONTS=FONTS.filter(function(f){return f.name!==name;});
+      KINDS.forEach(function(k){ if(S[k.id].font===name) S[k.id].font=''; });
+      saveFonts(FONTS);
+      renderLibrary();
+      renderFontLists();
+      applyPreview();
+      document.getElementById('fontStatus').textContent='Voafafa ny fanehoan-tsoratra: '+name+'.';
+    });
+  });
+}
+
+function renderFontLists(){
+  mergeBundled();
+  KINDS.forEach(function(k){
+    var holder=document.getElementById('fontpicker-'+k.id); if(!holder)return;
+    var list=fontsFor(k.id);
+    var current=S[k.id].font||'';
+    var currentLabel=current?current:'Fanehoan-tsoratra voalohany';
+    holder.innerHTML='<button type="button" class="font-picker-btn" aria-haspopup="true" aria-expanded="false"><span class="font-picker-name" style="font-family:'+escHtml(fontStack(current,k.fallback))+'">'+escHtml(currentLabel)+'</span><span class="font-picker-arrow" aria-hidden="true">▾</span></button>'
+      +'<div class="font-popup-inline" hidden><button type="button" class="font-popup-item" data-font=""><span>Fanehoan-tsoratra voalohany</span>'+(current===''?' <b>✓</b>':'')+'</button>'
+      + list.map(function(f){
+          return '<button type="button" class="font-popup-item" data-font="'+escHtml(f.name)+'"><span style="font-family:'+escHtml(fontStack(f.name,k.fallback))+'">'+escHtml(f.name)+'</span>'+(current===f.name?' <b>✓</b>':'')+'</button>';
+        }).join('')
+      +(list.length?'':'<p class="note" style="padding:8px 10px">Tsy mbola misy fanehoan-tsoratra voatahiry ho an\'ity karazana ity.</p>')
+      +'</div>';
+    var btn=holder.querySelector('.font-picker-btn'), popup=holder.querySelector('.font-popup-inline');
+    function closeOthers(){
+      document.querySelectorAll('.font-popup-inline').forEach(function(p){ if(p!==popup){p.hidden=true;} });
+      document.querySelectorAll('.font-picker-btn').forEach(function(b){ if(b!==btn){b.setAttribute('aria-expanded','false');} });
+    }
+    btn.addEventListener('click',function(e){
+      e.stopPropagation();
+      var open=popup.hidden;
+      closeOthers();
+      popup.hidden=!open;
+      btn.setAttribute('aria-expanded', open?'true':'false');
+    });
+    popup.querySelectorAll('.font-popup-item').forEach(function(item){
+      item.addEventListener('click',function(){
+        var chosen=item.getAttribute('data-font');
+        S[k.id].font=chosen;
+        var found=FONTS.find(function(x){return x.name===chosen;});
+        if(found){
+          if(found.data||found.url) registerFont(found.name, found.data||found.url);
+          else {
+            var defMatch=matchDefaultDef(found.name);
+            if(defMatch) registerFontCandidates(defMatch.name, defMatch.files);
+          }
+        }
+        popup.hidden=true;
+        btn.setAttribute('aria-expanded','false');
+        applyPreview();
+        renderFontLists();
+      });
+    });
+  });
+}
+
+document.addEventListener('click',function(e){
+  if(!e.target.closest('.font-picker')){
+    document.querySelectorAll('.font-popup-inline').forEach(function(p){p.hidden=true;});
+    document.querySelectorAll('.font-picker-btn').forEach(function(b){b.setAttribute('aria-expanded','false');});
+  }
+});
+document.addEventListener('keydown',function(e){
+  if(e.key==='Escape'){
+    document.querySelectorAll('.font-popup-inline').forEach(function(p){p.hidden=true;});
+    document.querySelectorAll('.font-picker-btn').forEach(function(b){b.setAttribute('aria-expanded','false');});
+  }
+});
+
+var box=document.getElementById('textSettings');
+box.innerHTML=KINDS.map(function(k){
+  return '<fieldset class="tefy-fieldset"><legend>'+k.label+'</legend>'
+    +'<div class="tefy-grid">'
+    +'<div class="field"><label>Fihaingon-tsoratra</label><div class="seg"><label><input type="radio" name="style-'+k.id+'" value="normal"> Malia</label><label><input type="radio" name="style-'+k.id+'" value="italic"> Mandry</label><label><input type="radio" name="style-'+k.id+'" value="bold"> Matevina</label><label><input type="radio" name="style-'+k.id+'" value="bolditalic"> Mandry matevina</label></div></div>'
+    +'<div class="field"><label>Haben-tsoratra: <span class="range-val" id="sizeVal-'+k.id+'">'+S[k.id].size+'</span>px</label><input type="range" id="size-'+k.id+'" min="12" max="48" step="1" value="'+S[k.id].size+'"></div>'
+    +'<div class="field"><label>Lokon-tsoratra</label><input type="color" id="color-'+k.id+'" value="'+S[k.id].color+'"></div>'
+    +'<div class="field"><label>Misafidy fanehoan-tsoratra</label><div class="font-picker" id="fontpicker-'+k.id+'"></div></div>'
+    +'</div></fieldset>';
+}).join('');
+
+KINDS.forEach(function(k){
+  var stRadio=document.querySelector('input[name="style-'+k.id+'"][value="'+currentStyle(S[k.id])+'"]');
+  if(stRadio) stRadio.checked=true;
+  var _sizeEl=document.getElementById('size-'+k.id);
+  function _onSize(e){S[k.id].size=+e.target.value;document.getElementById('sizeVal-'+k.id).textContent=S[k.id].size;applyPreview();}
+  _sizeEl.addEventListener('input',_onSize); _sizeEl.addEventListener('change',_onSize);
+  var _colEl=document.getElementById('color-'+k.id);
+  function _onCol(e){S[k.id].color=e.target.value;applyPreview();}
+  _colEl.addEventListener('input',_onCol); _colEl.addEventListener('change',_onCol);
+  document.querySelectorAll('input[name="style-'+k.id+'"]').forEach(function(r){
+    r.addEventListener('change',function(){var p=styleParts(r.value);S[k.id].style=p.style;S[k.id].weight=p.weight;applyPreview();});
+  });
+});
+
+document.querySelector('input[name="theme"][value="'+S.theme+'"]').checked=true;
+document.getElementById('brandColor').value=S.brand;
+document.getElementById('bgColor').value=S.bg;
+document.getElementById('cardColor').value=S.card;
+document.getElementById('accentColor').value=S.accent;
+document.querySelectorAll('input[name="theme"]').forEach(function(r){
+  r.addEventListener('change',function(){S.theme=r.value;applyPreview();});
+});
+['brandColor','bgColor','cardColor','accentColor'].forEach(function(id){
+  var el=document.getElementById(id);
+  function _on(e){
+    var key={brandColor:'brand',bgColor:'bg',cardColor:'card',accentColor:'accent'}[id];
+    S[key]=e.target.value;
+    if(key==='accent'){S.he.color=e.target.value;var hc=document.getElementById('color-he');if(hc)hc.value=e.target.value;}
+    applyPreview();
+  }
+  el.addEventListener('input',_on); el.addEventListener('change',_on);
+});
+
+document.getElementById('fontFile').addEventListener('change',function(e){
+  var f=e.target.files[0]; if(!f)return;
+  var name=(document.getElementById('fontName').value.trim()||f.name.replace(/\.[^.]+$/,''));
+  var rd=new FileReader();
+  rd.onload=function(){
+    pendingFont={name:name,data:rd.result};
+    document.getElementById('fontName').value=name;
+    registerFont(name,rd.result);
+    document.getElementById('fontStatus').textContent='Vonona ny fanehoan-tsoratra: '+name+'. Tsindrio ny Tahirizo font.';
+  };
+  rd.readAsDataURL(f);
+});
+document.getElementById('fontName').addEventListener('input',function(e){
+  if(pendingFont) pendingFont.name=e.target.value.trim();
+});
+document.getElementById('saveFontBtn').addEventListener('click',function(){
+  var name=(document.getElementById('fontName').value.trim()||(pendingFont&&pendingFont.name)||'');
+  var kind=document.getElementById('fontKind').value;
+  var status=document.getElementById('fontStatus');
+  if(!name){
+    status.textContent='Soraty aloha ny anaran\'ny fanehoan-tsoratra, na fidio rakitra iray.';
+    return;
+  }
+  var kinds = kind==='all'?['all']:[kind];
+  if(pendingFont && pendingFont.data){
+    var existing=FONTS.find(function(f){return f.name===name;});
+    if(existing){
+      existing.data=pendingFont.data;
+      if(kinds.indexOf('all')>=0) existing.kinds=['all'];
+      else kinds.forEach(function(kx){if(existing.kinds.indexOf(kx)<0)existing.kinds.push(kx);});
+    }else{
+      FONTS.push({name:name,data:pendingFont.data,kinds:kinds});
+    }
+    registerFont(name,pendingFont.data);
+    try{ saveFonts(FONTS); }
+    catch(e){ status.textContent='Tsy voatahiry tao amin\'ny navigateur ilay rakitra (lehibe loatra), fa azo ampiasaina mandritra ity session ity. Andramo rakitra kely kokoa raha tiana hotehirizina.'; }
+    if(kind==='all'){ KINDS.forEach(function(k){ S[k.id].font=name; }); }
+    else { S[kind].font=name; }
+    pendingFont=null;
+    document.getElementById('fontFile').value='';
+    status.textContent='✓ Voatahiry ny fanehoan-tsoratra: '+name+'.';
+    renderLibrary();
+    renderFontLists();
+    applyPreview();
+    return;
+  }
+  var ex=FONTS.find(function(f){return f.name===name;});
+  if(ex){
+    if(kinds.indexOf('all')>=0) ex.kinds=['all'];
+    else kinds.forEach(function(kx){if(ex.kinds.indexOf(kx)<0)ex.kinds.push(kx);});
+  }else{
+    FONTS.push({name:name,data:'',kinds:kinds});
+  }
+  try{ saveFonts(FONTS); }catch(e){}
+  if(kind==='all'){ KINDS.forEach(function(k){ S[k.id].font=name; }); }
+  else { S[kind].font=name; }
+  status.textContent='✓ Voatahiry ny fanehoan-tsoratra: '+name+'.';
+  renderLibrary();
+  renderFontLists();
+  applyPreview();
+});
+
+(function(){
+  var w=document.getElementById('showWelcome');
+  if(w){w.checked=S.showWelcome!==false; w.addEventListener('change',function(){S.showWelcome=w.checked;});}
+  ['pron','he','fr','mg'].forEach(function(k){
+    var el=document.getElementById('col-'+k);
+    if(el){el.checked=S.cols[k]!==false; el.addEventListener('change',function(){S.cols[k]=el.checked;});}
+  });
+})();
+
+document.getElementById('saveBtn').addEventListener('click',function(){
+  try{
+    localStorage.setItem('lilmod_cols',JSON.stringify(S.cols));
+    localStorage.setItem(KEY,JSON.stringify(S));
+    if(S.he&&S.he.size) localStorage.setItem('lilmod_fontsize',String(S.he.size));
+    try{ saveFonts(FONTS); }catch(e2){}
+    document.getElementById('saveStatus').textContent='✓ Voatahiry — miverena amin\'ny lesona hijerena azy';
+  }catch(e){
+    document.getElementById('saveStatus').textContent='Tsy voatahiry. Andramo indray.';
+  }
+});
+document.getElementById('resetBtn').addEventListener('click',function(){
+  localStorage.removeItem(KEY);
+  localStorage.removeItem(FONTKEY);
+  localStorage.removeItem('lilmod_fontsize');
+  localStorage.removeItem('lilmod_cols');
+  location.reload();
+});
+
+renderLibrary();
+renderFontLists();
+applyPreview();
+})();
+</script>
+<script>
+window.addEventListener('load', function(){ setTimeout(function(){ var s=document.getElementById('splash'); if(s) s.classList.add('done'); }, 400); });
+setTimeout(function(){ var s=document.getElementById('splash'); if(s) s.classList.add('done'); }, 2500);
+</script>
+</body>
+</html>
